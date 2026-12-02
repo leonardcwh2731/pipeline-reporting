@@ -1,0 +1,4 @@
+title = "pipeline-reporting gitleaks config"
+
+[extend]
+useDefault = true
