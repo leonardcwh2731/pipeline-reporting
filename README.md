@@ -26,7 +26,7 @@ it must never disagree, or nobody trusts either.
 ## How it works
 
 ```mermaid
-%%{init: {"flowchart": {"htmlLabels": false}}}%%
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     A["Contacts and<br/>dated events"] --> B["Count each<br/>stage"]
     W["Pick a week,<br/>month or<br/>quarter"] --> B

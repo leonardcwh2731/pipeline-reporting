@@ -1,7 +1,7 @@
 # Architecture
 
 ```mermaid
-%%{init: {"flowchart": {"htmlLabels": false}}}%%
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart LR
     A["Contacts and<br/>dated events"] --> B["Count each<br/>stage"]
     W["Week, month,<br/>quarter or<br/>all time"] --> B
