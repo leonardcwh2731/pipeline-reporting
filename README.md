@@ -1,6 +1,6 @@
 # Pipeline Reporting: one funnel, one set of numbers, every surface
 
-> Part of Relationship Digest, a system I built and run in production for B2B creative agencies. See the [hub repo](https://github.com/leonardcwh2731/relationship-digest).
+> Part of Relationship Digest, a system I built and run in production for B2B creative agencies. See the [hub repo](https://github.com/leonardcwh2731/veraops).
 
 ![CI](https://github.com/leonardcwh2731/pipeline-reporting/actions/workflows/ci.yml/badge.svg)
 
