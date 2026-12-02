@@ -26,34 +26,38 @@ it must never disagree, or nobody trusts either.
 ## How it works
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}}}%%
 flowchart LR
-    A["Contacts with dated<br/>events"] --> B[count_funnel]
-    W["Window: week / month<br/>/ quarter"] --> B
-    B --> C[(counts dict)]
-    C --> D[build_tiles]
-    D --> T[Stat tiles]
-    D --> F[Funnel SVG]
-    C --> S[Stacked bar SVG]
-    A --> M["Month to date vs<br/>same days last month"]
-    T --> R[Weekly report HTML]
-    F --> PNG["matplotlib PNG for<br/>email"] --> R
+    A["Contacts and<br/>dated events"] --> B["Count each<br/>stage"]
+    W["Pick a week,<br/>month or<br/>quarter"] --> B
+    B --> C[("One set of<br/>numbers")]
+    C --> T["Stat tiles"]
+    C --> F["Funnel chart"]
+    T --> F
+    C --> S["Bar chart:<br/>where<br/>they went"]
+    A --> M["Month so far<br/>vs same days<br/>last month"]
+    T --> R["Weekly<br/>report"]
+    F --> PNG["Funnel as a<br/>picture for<br/>email"] --> R
     S --> R
     M --> R
-    R --> P[Freeze at preview<br/>Supabase Postgres] --> X["Scheduled job sends<br/>via Postmark"]
+    R --> P["Save the<br/>approved<br/>copy"] --> X["Send on<br/>schedule<br/>(Postmark)"]
 ```
 
-1. **Count.** One pass over contacts. Sends count by send date; replies, meetings, proposals
-   and closes count by their own date. Each replier is attributed to the one email that broke
-   the silence, so the three follow-up reply tiles sum to unique repliers.
-2. **Format.** `build_tiles` picks the period's stat set (a week stops at Meetings; a month
-   adds Referrals, Proposal and Opportunity Value; a quarter adds Closed and Closed Won).
-3. **Draw.** Bar sizes are computed from counts; printed numbers come from the tiles.
-4. **Compare.** Month to date against the same days of last month on outreach rate, time per
-   email, share of the suggested draft kept, and share of words the client added. Each gets a
-   progressing / stalling verdict.
-5. **Report.** HTML is rendered, hashed and stored at preview (Supabase Postgres in
-   production, SQLite here). A scheduled job sends the stored copy through Postmark. The funnel
-   SVG is rasterised with matplotlib for email clients that block inline SVG.
+1. **Count each stage.** One pass over contacts produces one set of numbers. Sends count by
+   send date; replies, meetings, proposals and closes count by their own date. Each replier is
+   credited to the one email that broke the silence, so the three follow-up reply tiles add up
+   to unique repliers.
+2. **Stat tiles.** Each period shows its own set (a week stops at Meetings; a month adds
+   Referrals, Proposal and Opportunity Value; a quarter adds Closed and Closed Won).
+3. **Funnel chart and bar chart.** Bar sizes are worked out from the numbers; the numbers
+   printed on the chart come from the tiles, so the two always agree.
+4. **Month so far vs same days last month.** Compares outreach rate, time per email, share of
+   the suggested draft kept, and share of words the client added. Each gets a progressing /
+   stalling verdict.
+5. **Save the approved copy, then send on schedule.** The weekly report is saved exactly as
+   reviewed at preview (Supabase in production, a local database here). A scheduled job sends
+   that saved copy through Postmark. The funnel is also turned into a picture for email
+   programs that cannot show the chart directly.
 
 A month funnel from the synthetic demo data:
 

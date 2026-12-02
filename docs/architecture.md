@@ -1,49 +1,53 @@
 # Architecture
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}}}%%
 flowchart LR
-    A["Contacts with dated<br/>events<br/>suggested, sent,<br/>replied, met,<br/>proposal, closed,<br/>estimates"] --> B[count_funnel<br/>contacts + window]
-    W["Window<br/>week / month /<br/>quarter / all time"] --> B
-    B --> C[(counts dict)]
-    C --> D["build_tiles<br/>labels, rates,<br/>captions"]
-    D --> T[Stat tiles]
-    D --> F[funnel_svg]
+    A["Contacts and<br/>dated events"] --> B["Count each<br/>stage"]
+    W["Week, month,<br/>quarter or<br/>all time"] --> B
+    B --> C[("One set of<br/>numbers")]
+    C --> D["Labels and<br/>rates"]
+    D --> T["Stat tiles"]
+    D --> F["Funnel chart"]
     C --> F
-    C --> S[stacked_bar_svg]
-    S2["Outreach sessions<br/>time, % kept, %<br/>added"] --> M["mtd_progress<br/>this month vs same<br/>days last month"]
+    C --> S["Bar chart:<br/>where<br/>they went"]
+    S2["Time, % kept<br/>and % added"] --> M["Month so far<br/>vs same days<br/>last month"]
     A --> M
-    T --> R[render_weekly_report]
+    T --> R["Build the<br/>weekly<br/>report"]
     F --> R
     S --> R
     M --> R
-    F --> G[matplotlib PNG<br/>for email clients]
+    F --> G["Funnel as a<br/>picture for<br/>email"]
     G --> R
-    R --> P["freeze_preview<br/>HTML + hash in<br/>Supabase Postgres<br/>SQLite in this repo"]
-    P --> Q[schedule]
-    Q --> X["send_due job<br/>Postmark sends the<br/>stored HTML"]
+    R --> P["Save the<br/>approved<br/>copy"]
+    P --> Q["Schedule<br/>the send"]
+    Q --> X["Send saved<br/>copy<br/>(Postmark)"]
 ```
 
 ## Data flow
 
-1. **Input.** Each contact carries one date per event: suggested, initial send, first and
-   second follow-up, first reply, meeting, referral, proposal, closed, plus a list of dated
-   estimates. Dates are what make windowing possible; a single "current status" field cannot
-   tell you when something happened.
-2. **Count.** `count_funnel(contacts, window)` makes one pass and returns a flat dict.
-   Sends count by send date. Outcomes count by their own event date. The suggested cohort is
-   split three ways (reached / pending / after actions) for the stacked bar.
-3. **Format.** `build_tiles(counts, kind)` picks the period's stat set and computes each
-   rate with a stated denominator. A zero denominator returns `None`, shown as "—".
-4. **Draw.** `funnel_svg` and `stacked_bar_svg` take the same counts dict. Bar sizes are
-   computed from counts, and every printed number is read from `build_tiles`, so the chart
-   and the tiles share one code path.
-5. **Compare.** `mtd_progress` compares this month to date with the same days of last month
-   on four measures and gives each a progressing / stalling verdict, plus an overall one.
-6. **Report.** `render_weekly_report` assembles tiles, charts and the month-to-date table.
-   `ReportStore.freeze_preview` stores the reviewed HTML and its hash (Supabase Postgres in
-   production, SQLite here); a scheduled job calls `send_due`, which sends that stored copy
-   through Postmark. Email clients block inline SVG, so the funnel is also rasterised with
-   matplotlib by replaying the same SVG elements.
+1. **Contacts and dated events.** Each contact carries one date per event: suggested, first
+   send, first and second follow-up, first reply, meeting, referral, proposal, closed, plus a
+   list of dated estimates. Dates are what make windowing possible; a single "current status"
+   field cannot tell you when something happened.
+2. **Count each stage.** One pass over the contacts for the chosen week, month, quarter or all
+   time produces one set of numbers. Sends count by send date. Outcomes count by their own
+   event date. The suggested contacts are split three ways (reached, pending, after actions)
+   for the bar chart.
+3. **Labels and rates.** The period's stat set is picked and each rate is worked out
+   with a stated denominator. When there is nothing to divide by, the tile shows "—".
+4. **Funnel chart and bar chart.** Both draw from the same set of numbers. Bar sizes come from
+   the numbers, and every printed number is read from the tiles, so the charts and the tiles
+   always agree.
+5. **Month so far vs same days last month.** Compares this month to date with the same days of
+   last month on four measures (including writing time, % of the draft kept and % of words
+   added) and gives each a progressing / stalling verdict, plus an overall one.
+6. **Build the weekly report.** Tiles, charts and the month-to-date table are put together.
+   Email programs cannot show the chart directly, so the funnel is also turned into a picture
+   from exactly the same drawing.
+7. **Save the approved copy, schedule, send.** The reviewed report is saved with a fingerprint
+   (Supabase in production, a local database here); a scheduled job later sends that saved
+   copy through Postmark.
 
 ## Module map
 
