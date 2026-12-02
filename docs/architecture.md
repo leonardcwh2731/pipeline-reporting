@@ -16,9 +16,11 @@ flowchart LR
     F --> R
     S --> R
     M --> R
-    R --> P[freeze_preview<br/>store HTML + hash]
+    F --> G[matplotlib PNG<br/>for email clients]
+    G --> R
+    R --> P[freeze_preview<br/>HTML + hash in Supabase Postgres<br/>SQLite in this repo]
     P --> Q[schedule]
-    Q --> X[send_due<br/>sends the stored HTML]
+    Q --> X[send_due job<br/>Postmark sends the stored HTML]
 ```
 
 ## Data flow
@@ -38,8 +40,10 @@ flowchart LR
 5. **Compare.** `mtd_progress` compares this month to date with the same days of last month
    on four measures and gives each a progressing / stalling verdict, plus an overall one.
 6. **Report.** `render_weekly_report` assembles tiles, charts and the month-to-date table.
-   `ReportStore.freeze_preview` stores the reviewed HTML and its hash; `send_due` sends that
-   stored copy at the scheduled time.
+   `ReportStore.freeze_preview` stores the reviewed HTML and its hash (Supabase Postgres in
+   production, SQLite here); a scheduled job calls `send_due`, which sends that stored copy
+   through Postmark. Email clients block inline SVG, so the funnel is also rasterised with
+   matplotlib by replaying the same SVG elements.
 
 ## Module map
 
@@ -51,4 +55,6 @@ flowchart LR
 | `charts.py` | `funnel_svg`, `stacked_bar_svg` |
 | `mtd.py` | Verdicts, overall rule, `mtd_progress` |
 | `report.py` | HTML report, SQLite `ReportStore`, `EmailSender` protocol + `MockSender` |
+| `adapters/postmark.py` | `PostmarkSender`: real Postmark REST call, token from env |
+| `adapters/matplotlib_png.py` | Replays the funnel SVG as a PNG for email |
 | `fixtures.py` | Load the synthetic JSON fixtures |

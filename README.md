@@ -36,10 +36,10 @@ flowchart LR
     C --> S[Stacked bar SVG]
     A --> M[Month to date vs same days last month]
     T --> R[Weekly report HTML]
-    F --> R
+    F --> PNG[matplotlib PNG for email] --> R
     S --> R
     M --> R
-    R --> P[Freeze at preview] --> X[Scheduled send of the frozen copy]
+    R --> P[Freeze at preview<br/>Supabase Postgres] --> X[Scheduled job sends via Postmark]
 ```
 
 1. **Count.** One pass over contacts. Sends count by send date; replies, meetings, proposals
@@ -51,8 +51,9 @@ flowchart LR
 4. **Compare.** Month to date against the same days of last month on outreach rate, time per
    email, share of the suggested draft kept, and share of words the client added. Each gets a
    progressing / stalling verdict.
-5. **Report.** HTML is rendered, hashed and stored at preview. The scheduled job sends the
-   stored copy.
+5. **Report.** HTML is rendered, hashed and stored at preview (Supabase Postgres in
+   production, SQLite here). A scheduled job sends the stored copy through Postmark. The funnel
+   SVG is rasterised with matplotlib for email clients that block inline SVG.
 
 A month funnel from the synthetic demo data:
 
@@ -131,10 +132,10 @@ MONTH TO DATE · 2026-11-01 to 2026-11-20 vs 2026-10-01 to 2026-10-20
   overall -> stalling
 
 WEEKLY REPORT · previewed hash fbc1be68eef9c8bf, sent hash fbc1be68eef9c8bf, match=True, sent=['agency-a:2026-11-16']
-  wrote output/weekly_report.html, funnel_month.svg, where_suggested_went.svg
+  wrote output/weekly_report.html, funnel_month.svg/.png, where_suggested_went.svg
 ```
 
-The demo also writes `output/weekly_report.html` and the two SVGs. Regenerate the fixtures with
+The demo also writes `output/weekly_report.html`, the two SVGs and the PNG email copy of the funnel. Regenerate the fixtures with
 `python scripts/make_sample_data.py`; run the tests with `pytest`.
 
 ## Design decisions
@@ -157,5 +158,6 @@ The demo also writes `output/weekly_report.html` and the two SVGs. Regenerate th
 
 ## Stack
 
-Python 3.9+ standard library (dataclasses, sqlite3, hashlib), hand-written SVG, pytest, ruff.
-Faker for the synthetic fixtures. No external services.
+Python 3.9+, hand-written SVG, matplotlib (PNG for email), Postmark (email delivery),
+Supabase Postgres in production (SQLite in this repo), pytest, ruff, Faker for fixtures.
+The demo and tests use a mock sender and make no network calls.

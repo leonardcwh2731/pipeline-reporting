@@ -66,6 +66,12 @@ def main() -> None:
     out.mkdir(exist_ok=True)
     (out / "funnel_month.svg").write_text(charts.funnel_svg(month_counts, "month"))
     (out / "where_suggested_went.svg").write_text(charts.stacked_bar_svg(month_counts))
+    try:  # the email copy: the same SVG rasterised with matplotlib (optional dependency)
+        from pipeline_reporting.adapters.matplotlib_png import svg_to_png
+
+        svg_to_png(charts.funnel_svg(month_counts, "month"), str(out / "funnel_month.png"))
+    except ImportError:
+        pass
 
     week = window_for("week", TODAY)
     week_counts = f.count_funnel(agency["contacts"], week)
@@ -74,13 +80,13 @@ def main() -> None:
     reviewed = store.freeze_preview("agency-a:2026-11-16", "founder@example.com",
                                     f"Weekly pipeline report · {week.label}", html)
     store.schedule("agency-a:2026-11-16", datetime(2026, 11, 23, 10, 0))
-    sender = MockSender()
+    sender = MockSender()  # production: adapters.postmark.PostmarkSender
     sent_ids = store.send_due(datetime(2026, 11, 23, 10, 0), sender)
     sent_hash = html_hash(sender.outbox[0]["html"])
     (out / "weekly_report.html").write_text(html)
     print(f"\nWEEKLY REPORT · previewed hash {reviewed}, sent hash {sent_hash}, "
           f"match={reviewed == sent_hash}, sent={sent_ids}")
-    print(f"  wrote {out.relative_to(ROOT)}/weekly_report.html, funnel_month.svg, "
+    print(f"  wrote {out.relative_to(ROOT)}/weekly_report.html, funnel_month.svg/.png, "
           f"where_suggested_went.svg")
 
 
