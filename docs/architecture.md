@@ -2,15 +2,15 @@
 
 ```mermaid
 flowchart LR
-    A[Contacts with dated events<br/>suggested, sent, replied, met,<br/>proposal, closed, estimates] --> B[count_funnel<br/>contacts + window]
-    W[Window<br/>week / month / quarter / all time] --> B
+    A["Contacts with dated<br/>events<br/>suggested, sent,<br/>replied, met,<br/>proposal, closed,<br/>estimates"] --> B[count_funnel<br/>contacts + window]
+    W["Window<br/>week / month /<br/>quarter / all time"] --> B
     B --> C[(counts dict)]
-    C --> D[build_tiles<br/>labels, rates, captions]
+    C --> D["build_tiles<br/>labels, rates,<br/>captions"]
     D --> T[Stat tiles]
     D --> F[funnel_svg]
     C --> F
     C --> S[stacked_bar_svg]
-    S2[Outreach sessions<br/>time, % kept, % added] --> M[mtd_progress<br/>this month vs same days last month]
+    S2["Outreach sessions<br/>time, % kept, %<br/>added"] --> M["mtd_progress<br/>this month vs same<br/>days last month"]
     A --> M
     T --> R[render_weekly_report]
     F --> R
@@ -18,9 +18,9 @@ flowchart LR
     M --> R
     F --> G[matplotlib PNG<br/>for email clients]
     G --> R
-    R --> P[freeze_preview<br/>HTML + hash in Supabase Postgres<br/>SQLite in this repo]
+    R --> P["freeze_preview<br/>HTML + hash in<br/>Supabase Postgres<br/>SQLite in this repo"]
     P --> Q[schedule]
-    Q --> X[send_due job<br/>Postmark sends the stored HTML]
+    Q --> X["send_due job<br/>Postmark sends the<br/>stored HTML"]
 ```
 
 ## Data flow

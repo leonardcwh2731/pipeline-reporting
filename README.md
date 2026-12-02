@@ -27,19 +27,19 @@ it must never disagree, or nobody trusts either.
 
 ```mermaid
 flowchart LR
-    A[Contacts with dated events] --> B[count_funnel]
-    W[Window: week / month / quarter] --> B
+    A["Contacts with dated<br/>events"] --> B[count_funnel]
+    W["Window: week / month<br/>/ quarter"] --> B
     B --> C[(counts dict)]
     C --> D[build_tiles]
     D --> T[Stat tiles]
     D --> F[Funnel SVG]
     C --> S[Stacked bar SVG]
-    A --> M[Month to date vs same days last month]
+    A --> M["Month to date vs<br/>same days last month"]
     T --> R[Weekly report HTML]
-    F --> PNG[matplotlib PNG for email] --> R
+    F --> PNG["matplotlib PNG for<br/>email"] --> R
     S --> R
     M --> R
-    R --> P[Freeze at preview<br/>Supabase Postgres] --> X[Scheduled job sends via Postmark]
+    R --> P[Freeze at preview<br/>Supabase Postgres] --> X["Scheduled job sends<br/>via Postmark"]
 ```
 
 1. **Count.** One pass over contacts. Sends count by send date; replies, meetings, proposals
