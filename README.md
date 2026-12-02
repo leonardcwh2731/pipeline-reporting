@@ -55,8 +55,8 @@ flowchart LR
    the suggested draft kept, and share of words the client added. Each gets a progressing /
    stalling verdict.
 5. **Save the approved copy, then send on schedule.** The weekly report is saved exactly as
-   reviewed at preview (Supabase in production, a local database here). A scheduled job sends
-   that saved copy through Postmark. The funnel is also turned into a picture for email
+   reviewed at preview (Supabase in production, a local database here). A once-a-minute
+   scheduler sends that saved copy through Postmark. The funnel is also turned into a picture for email
    programs that cannot show the chart directly.
 
 A month funnel from the synthetic demo data:
@@ -66,6 +66,25 @@ A month funnel from the synthetic demo data:
 ![Where suggested contacts went](docs/img/where_suggested_went.svg)
 
 More detail: [docs/architecture.md](docs/architecture.md).
+
+### Where this repo simplifies production
+
+- **One report instead of several surfaces.** In production the tiles and funnel go out in the
+  weekly, monthly and quarterly snapshot emails, the month-to-date verdicts live in the
+  operator's analysis view, and the weekly key-account report is a separate email. All of them
+  are frozen at preview. Here they are combined into one weekly report.
+- **Reached Out.** Production counts Reached Out over the period's suggested contacts (from
+  each contact's verified outcome stage); this repo counts first sends by send date.
+- **Follow-up tiles.** Production's First / Second Follow-Up tiles show follow-ups sent in the
+  period, over reached out and over first follow-ups. This repo shows replies at each stage
+  over follow-ups sent at that stage (production shows those in a separate reply-attribution
+  strip).
+- **Zero denominators.** Production's funnel chart prints "—", but its tiles print "0%" so no
+  tile is left blank. This repo prints "—" in both.
+- **Replies before any recorded send.** Production keeps them in the reply total with no stage;
+  this repo leaves them out.
+- **After actions** are a yes/no flag here; production uses a classifier of the client's own
+  actions (and a fourth part of the bar for one client).
 
 ## Results in production
 
@@ -158,7 +177,6 @@ The demo also writes `output/weekly_report.html`, the two SVGs and the PNG email
 - Add confidence labels to month-to-date verdicts when either side has only a few samples.
 - Store a snapshot of each period's counts so a past week can be replayed exactly as it read
   at the time, even after late data corrections.
-- Add a PNG renderer for email clients that block inline SVG.
 
 ## Stack
 

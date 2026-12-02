@@ -46,8 +46,8 @@ flowchart LR
    Email programs cannot show the chart directly, so the funnel is also turned into a picture
    from exactly the same drawing.
 7. **Save the approved copy, schedule, send.** The reviewed report is saved with a fingerprint
-   (Supabase in production, a local database here); a scheduled job later sends that saved
-   copy through Postmark.
+   (Supabase in production, a local database here); a once-a-minute scheduler later sends
+   that saved copy through Postmark.
 
 ## Module map
 

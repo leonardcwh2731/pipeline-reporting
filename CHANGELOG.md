@@ -18,7 +18,7 @@ Leadership wanted to know mid-month whether the account was improving. Comparing
 month with a full one always looked like a decline, so the baseline became the same days of
 the previous month.
 
-## 2026-07-29: Show where the suggested contacts went
+## 2026-07-30: Show where the suggested contacts went
 The funnel only follows contacts who were emailed, so it could not explain the ones who were
 not. Added a 100% stacked bar splitting suggestions into reached out, still pending, and
 stopped by the client. A zero part draws no segment but is named.
@@ -33,7 +33,7 @@ A flow diagram with hand-adjusted node positions and the stat tiles beside it we
 separately and disagreed. The new funnel is drawn from the same counts dict as the tiles, with
 no stored layout.
 
-## 2026-07-22: Count outcomes in the period they happened
+## 2026-07-23: Count outcomes in the period they happened
 Replies from contacts suggested in an earlier period were silently dropped, so some periods
 showed zero replies when real replies had arrived. Outcomes now count by their own event date.
 

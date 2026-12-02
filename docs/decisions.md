@@ -7,7 +7,7 @@ and the weekly report all read it. The chart even takes its printed numbers from
 `build_tiles`.
 
 **Why.** In production a flow diagram and the stat tiles beside it were computed by separate
-code. They drifted, and a client saw two different numbers for the same stage on one screen.
+code. They drifted, and the same stage showed two different numbers on one screen.
 
 **Trade-off.** The chart can only show what the tiles can express. Richer flow views (who
 moved from which stage to which) are not possible without adding them to the counts first.
@@ -31,7 +31,8 @@ so.
 
 **Decision.** Replies are shown over contacts reached out **and** over total emails sent.
 Meetings are shown over reached out **and** over replies. Follow-up replies are over
-follow-ups sent at that stage. A zero denominator renders "—", never "0%".
+follow-ups sent at that stage. A zero denominator renders "—", never "0%". (Production's
+funnel chart does the same; its tiles print "0%" instead so no tile is left blank.)
 
 **Why.** "Replies ÷ reached out" tells you how good the targeting is. "Replies ÷ emails sent"
 tells you what each extra follow-up buys. They answer different questions. "0%" on a stage
@@ -44,7 +45,8 @@ denominator so it stays readable.
 
 **Decision.** A reply is attributed to the latest send on or before the first reply. Initial,
 first and second follow-up reply counts are mutually exclusive and sum to unique repliers.
-A reply dated before every recorded send gets no stage and is not counted.
+A reply dated before every recorded send gets no stage. This repo leaves it out; production
+still counts it in the reply total, just not in a stage tile.
 
 **Why.** Adding up per-stage reply counts that overlap overstates replies. Attributing to the
 first reply (not the latest) credits the email that broke the silence.
@@ -63,8 +65,8 @@ target.
 tolerance band ("must improve by 5 points") showed "stalling" next to a green, improving
 number, which confused readers.
 
-**Trade-off.** Small samples can flip a verdict. The demo uses a minimum sample of 1 on each
-side (an example value); a higher minimum trades responsiveness for stability.
+**Trade-off.** Small samples can flip a verdict. The minimum sample is 1 on each side (the
+production value); a higher minimum trades responsiveness for stability.
 
 ## 6. The scheduled send is the frozen preview
 

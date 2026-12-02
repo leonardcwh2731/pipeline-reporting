@@ -6,7 +6,7 @@ and the sent copy could differ. Instead, preview stores the HTML and its hash, a
 scheduled send reads that stored copy.
 
 Production keeps these rows in Supabase Postgres and sends with Postmark
-(`adapters/postmark.py`) from a scheduled job; this repo uses SQLite and a mock sender.
+(`adapters/postmark.py`) from a once-a-minute scheduler; this repo uses SQLite and a mock sender.
 """
 from __future__ import annotations
 
