@@ -1,0 +1,5792 @@
+{
+ "agencies": [
+  {
+   "agency_id": "agency-a",
+   "contacts": [
+    {
+     "bounced": false,
+     "company": "Dawson Group",
+     "contact_id": "agency-a-0001",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-08-07",
+     "name": "Joseph Carter",
+     "suggested_on": "2026-08-03"
+    },
+    {
+     "bounced": false,
+     "company": "Parker Group",
+     "contact_id": "agency-a-0002",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-08-20",
+     "initial_sent": "2026-08-06",
+     "name": "Tyler Anderson",
+     "suggested_on": "2026-08-03"
+    },
+    {
+     "bounced": false,
+     "company": "Evans, Evans and Wilson",
+     "contact_id": "agency-a-0003",
+     "estimates": [],
+     "first_reply_on": "2026-08-10",
+     "initial_sent": "2026-08-09",
+     "meeting_on": "2026-08-18",
+     "name": "Gary Aguilar",
+     "suggested_on": "2026-08-04"
+    },
+    {
+     "bounced": false,
+     "company": "Gray-Richardson",
+     "contact_id": "agency-a-0004",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-08-07",
+     "name": "Terry Morales",
+     "suggested_on": "2026-08-04"
+    },
+    {
+     "bounced": false,
+     "company": "Hamilton Inc",
+     "contact_id": "agency-a-0005",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-08-07",
+     "name": "Joshua Allen",
+     "suggested_on": "2026-08-05"
+    },
+    {
+     "bounced": false,
+     "company": "Warren, Calderon and Stevens",
+     "contact_id": "agency-a-0006",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-08-09",
+     "name": "Holly Salazar",
+     "suggested_on": "2026-08-05"
+    },
+    {
+     "bounced": false,
+     "company": "Cross, Stevens and Black",
+     "contact_id": "agency-a-0007",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-08-23",
+     "initial_sent": "2026-08-09",
+     "name": "Mrs. Margaret Smith",
+     "suggested_on": "2026-08-06"
+    },
+    {
+     "bounced": false,
+     "company": "Moore LLC",
+     "contact_id": "agency-a-0008",
+     "estimates": [
+      {
+       "on": "2026-08-25",
+       "value": 25000
+      },
+      {
+       "on": "2026-08-29",
+       "value": 21250
+      }
+     ],
+     "first_reply_on": "2026-08-13",
+     "initial_sent": "2026-08-08",
+     "meeting_on": "2026-08-17",
+     "name": "Ashley Riley",
+     "proposal_on": "2026-08-25",
+     "referral_on": "2026-08-29",
+     "suggested_on": "2026-08-06"
+    },
+    {
+     "bounced": false,
+     "company": "Haney Group",
+     "contact_id": "agency-a-0009",
+     "estimates": [
+      {
+       "on": "2026-08-31",
+       "value": 40000
+      },
+      {
+       "on": "2026-09-09",
+       "value": 34000
+      }
+     ],
+     "first_reply_on": "2026-08-13",
+     "initial_sent": "2026-08-07",
+     "meeting_on": "2026-08-17",
+     "name": "George Anderson",
+     "proposal_on": "2026-08-31",
+     "referral_on": "2026-08-27",
+     "suggested_on": "2026-08-07"
+    },
+    {
+     "bounced": false,
+     "company": "Smith, Miller and Lozano",
+     "contact_id": "agency-a-0010",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-08-21",
+     "fu2_sent": "2026-09-04",
+     "initial_sent": "2026-08-07",
+     "name": "Donald Jones",
+     "suggested_on": "2026-08-07"
+    },
+    {
+     "bounced": false,
+     "company": "Brown-Arnold",
+     "contact_id": "agency-a-0011",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-08-26",
+     "initial_sent": "2026-08-12",
+     "name": "Patrick Rivas",
+     "suggested_on": "2026-08-10"
+    },
+    {
+     "bounced": true,
+     "company": "Robinson PLC",
+     "contact_id": "agency-a-0012",
+     "estimates": [],
+     "initial_sent": "2026-08-13",
+     "name": "Bryan Johnson",
+     "suggested_on": "2026-08-10"
+    },
+    {
+     "after_action": true,
+     "company": "Evans, Ferguson and York",
+     "contact_id": "agency-a-0013",
+     "estimates": [],
+     "name": "Joshua Marks",
+     "suggested_on": "2026-08-11"
+    },
+    {
+     "bounced": false,
+     "company": "Ford, Garcia and Ryan",
+     "contact_id": "agency-a-0014",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-08-28",
+     "initial_sent": "2026-08-14",
+     "name": "Vincent Nguyen",
+     "suggested_on": "2026-08-11"
+    },
+    {
+     "after_action": false,
+     "company": "Guerrero and Sons",
+     "contact_id": "agency-a-0015",
+     "estimates": [],
+     "name": "Holly Griffin",
+     "suggested_on": "2026-08-12"
+    },
+    {
+     "bounced": false,
+     "company": "Rivera, May and Mitchell",
+     "contact_id": "agency-a-0016",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-08-15",
+     "name": "Sarah Beard",
+     "suggested_on": "2026-08-12"
+    },
+    {
+     "bounced": false,
+     "company": "Gardner Group",
+     "contact_id": "agency-a-0017",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-08-29",
+     "initial_sent": "2026-08-15",
+     "name": "Rebecca Grant MD",
+     "suggested_on": "2026-08-13"
+    },
+    {
+     "bounced": false,
+     "company": "Thompson-Collins",
+     "contact_id": "agency-a-0018",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-08-19",
+     "name": "Ricky Patton",
+     "suggested_on": "2026-08-13"
+    },
+    {
+     "bounced": false,
+     "company": "Carey, Williams and Mason",
+     "contact_id": "agency-a-0019",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-08-30",
+     "fu2_sent": "2026-09-13",
+     "initial_sent": "2026-08-16",
+     "name": "Justin Mccoy",
+     "suggested_on": "2026-08-14"
+    },
+    {
+     "bounced": false,
+     "company": "Butler, Bush and Simpson",
+     "contact_id": "agency-a-0020",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-01",
+     "initial_sent": "2026-08-18",
+     "name": "Jonathan White",
+     "suggested_on": "2026-08-14"
+    },
+    {
+     "bounced": false,
+     "company": "Martinez-Kelley",
+     "contact_id": "agency-a-0021",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-03",
+     "fu2_sent": "2026-09-17",
+     "initial_sent": "2026-08-20",
+     "name": "Robert Gutierrez",
+     "suggested_on": "2026-08-17"
+    },
+    {
+     "bounced": false,
+     "company": "Cohen-Garcia",
+     "contact_id": "agency-a-0022",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-08-22",
+     "name": "Paul Burns",
+     "suggested_on": "2026-08-17"
+    },
+    {
+     "bounced": false,
+     "company": "Mccoy-Anderson",
+     "contact_id": "agency-a-0023",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-04",
+     "fu2_sent": "2026-09-18",
+     "initial_sent": "2026-08-21",
+     "name": "Christopher Acevedo",
+     "suggested_on": "2026-08-18"
+    },
+    {
+     "bounced": false,
+     "company": "Keller-Ramirez",
+     "contact_id": "agency-a-0024",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-05",
+     "fu2_sent": "2026-09-19",
+     "initial_sent": "2026-08-22",
+     "name": "Kenneth Holland",
+     "suggested_on": "2026-08-18"
+    },
+    {
+     "after_action": false,
+     "company": "Blanchard and Sons",
+     "contact_id": "agency-a-0025",
+     "estimates": [],
+     "name": "Tracy Moore",
+     "suggested_on": "2026-08-19"
+    },
+    {
+     "after_action": true,
+     "company": "Rodriguez, Miller and Brown",
+     "contact_id": "agency-a-0026",
+     "estimates": [],
+     "name": "William Krueger",
+     "suggested_on": "2026-08-19"
+    },
+    {
+     "bounced": false,
+     "company": "Dodson-Miller",
+     "contact_id": "agency-a-0027",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-03",
+     "initial_sent": "2026-08-20",
+     "name": "Keith Morgan",
+     "suggested_on": "2026-08-20"
+    },
+    {
+     "bounced": false,
+     "company": "Good, Williams and Castro",
+     "contact_id": "agency-a-0028",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-07",
+     "fu2_sent": "2026-09-21",
+     "initial_sent": "2026-08-24",
+     "name": "Ana Moon",
+     "suggested_on": "2026-08-20"
+    },
+    {
+     "bounced": false,
+     "company": "Castro, Weber and Byrd",
+     "contact_id": "agency-a-0029",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-08",
+     "initial_sent": "2026-08-25",
+     "name": "Lisa Burns",
+     "suggested_on": "2026-08-21"
+    },
+    {
+     "bounced": false,
+     "company": "Garcia and Sons",
+     "contact_id": "agency-a-0030",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-07",
+     "initial_sent": "2026-08-24",
+     "name": "Thomas Green",
+     "suggested_on": "2026-08-21"
+    },
+    {
+     "bounced": false,
+     "company": "Navarro Ltd",
+     "contact_id": "agency-a-0031",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-07",
+     "initial_sent": "2026-08-24",
+     "name": "Sabrina Yang",
+     "suggested_on": "2026-08-24"
+    },
+    {
+     "bounced": false,
+     "company": "Johnson LLC",
+     "contact_id": "agency-a-0032",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-08-30",
+     "name": "Joseph Reyes",
+     "suggested_on": "2026-08-24"
+    },
+    {
+     "bounced": false,
+     "company": "Horton LLC",
+     "contact_id": "agency-a-0033",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-13",
+     "initial_sent": "2026-08-30",
+     "name": "Caitlin Duncan",
+     "suggested_on": "2026-08-25"
+    },
+    {
+     "bounced": false,
+     "company": "Johnson PLC",
+     "contact_id": "agency-a-0034",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-14",
+     "initial_sent": "2026-08-31",
+     "name": "Tracy Huynh",
+     "suggested_on": "2026-08-25"
+    },
+    {
+     "bounced": false,
+     "company": "Day, Davis and Terry",
+     "contact_id": "agency-a-0035",
+     "estimates": [],
+     "first_reply_on": "2026-09-01",
+     "initial_sent": "2026-08-31",
+     "name": "John Thompson",
+     "suggested_on": "2026-08-26"
+    },
+    {
+     "bounced": false,
+     "closed_on": "2026-10-27",
+     "company": "Foley-Porter",
+     "contact_id": "agency-a-0036",
+     "estimates": [
+      {
+       "on": "2026-09-28",
+       "value": 40000
+      },
+      {
+       "on": "2026-10-06",
+       "value": 34000
+      }
+     ],
+     "first_reply_on": "2026-09-04",
+     "initial_sent": "2026-08-29",
+     "meeting_on": "2026-09-14",
+     "name": "Deanna Brandt",
+     "proposal_on": "2026-09-28",
+     "suggested_on": "2026-08-26"
+    },
+    {
+     "after_action": false,
+     "company": "Padilla-Peterson",
+     "contact_id": "agency-a-0037",
+     "estimates": [],
+     "name": "Matthew Wong",
+     "suggested_on": "2026-08-27"
+    },
+    {
+     "bounced": false,
+     "company": "Church, Alexander and Vargas",
+     "contact_id": "agency-a-0038",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-12",
+     "fu2_sent": "2026-09-26",
+     "initial_sent": "2026-08-29",
+     "name": "Michelle Watson",
+     "suggested_on": "2026-08-27"
+    },
+    {
+     "bounced": false,
+     "company": "Ingram LLC",
+     "contact_id": "agency-a-0039",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-15",
+     "initial_sent": "2026-09-01",
+     "name": "Gary Casey",
+     "suggested_on": "2026-08-28"
+    },
+    {
+     "after_action": false,
+     "company": "Allison-Butler",
+     "contact_id": "agency-a-0040",
+     "estimates": [],
+     "name": "Douglas Jackson",
+     "suggested_on": "2026-08-28"
+    },
+    {
+     "bounced": false,
+     "company": "Kim, Garcia and Cabrera",
+     "contact_id": "agency-a-0041",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-09-06",
+     "name": "Deborah Calhoun",
+     "suggested_on": "2026-08-31"
+    },
+    {
+     "bounced": false,
+     "company": "Long-Small",
+     "contact_id": "agency-a-0042",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-09-06",
+     "name": "David Carpenter",
+     "suggested_on": "2026-08-31"
+    },
+    {
+     "bounced": false,
+     "company": "Shaffer and Sons",
+     "contact_id": "agency-a-0043",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-09-07",
+     "name": "Robin Kane",
+     "suggested_on": "2026-09-01"
+    },
+    {
+     "bounced": false,
+     "company": "Scott-Barnett",
+     "contact_id": "agency-a-0044",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-19",
+     "fu2_sent": "2026-10-03",
+     "initial_sent": "2026-09-05",
+     "name": "Samantha Moses",
+     "suggested_on": "2026-09-01"
+    },
+    {
+     "bounced": false,
+     "company": "Miller, Bowen and Turner",
+     "contact_id": "agency-a-0045",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-16",
+     "fu2_sent": "2026-09-30",
+     "initial_sent": "2026-09-02",
+     "name": "Mark Thomas",
+     "suggested_on": "2026-09-02"
+    },
+    {
+     "bounced": true,
+     "company": "Jackson-Joseph",
+     "contact_id": "agency-a-0046",
+     "estimates": [],
+     "initial_sent": "2026-09-03",
+     "name": "Jeffrey Stewart",
+     "suggested_on": "2026-09-02"
+    },
+    {
+     "bounced": false,
+     "company": "Sanchez, Norris and Davis",
+     "contact_id": "agency-a-0047",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-09-04",
+     "name": "Jennifer Wolf",
+     "suggested_on": "2026-09-03"
+    },
+    {
+     "bounced": false,
+     "closed_on": "2026-10-14",
+     "company": "Cook-Smith",
+     "contact_id": "agency-a-0048",
+     "estimates": [
+      {
+       "on": "2026-09-18",
+       "value": 8500
+      }
+     ],
+     "first_reply_on": "2026-09-09",
+     "initial_sent": "2026-09-08",
+     "meeting_on": "2026-09-15",
+     "name": "Courtney Clark",
+     "proposal_on": "2026-09-18",
+     "suggested_on": "2026-09-03"
+    },
+    {
+     "bounced": false,
+     "company": "Burgess Ltd",
+     "contact_id": "agency-a-0049",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-23",
+     "fu2_sent": "2026-10-07",
+     "initial_sent": "2026-09-09",
+     "name": "Brittany Bishop",
+     "suggested_on": "2026-09-04"
+    },
+    {
+     "bounced": false,
+     "company": "Patton-Vaughn",
+     "contact_id": "agency-a-0050",
+     "estimates": [],
+     "first_reply_on": "2026-09-11",
+     "initial_sent": "2026-09-09",
+     "meeting_on": "2026-09-22",
+     "name": "Kenneth Thompson",
+     "referral_on": "2026-09-29",
+     "suggested_on": "2026-09-04"
+    },
+    {
+     "bounced": false,
+     "company": "Smith PLC",
+     "contact_id": "agency-a-0051",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-27",
+     "fu2_sent": "2026-10-11",
+     "initial_sent": "2026-09-13",
+     "name": "Jamie Johnson",
+     "suggested_on": "2026-09-07"
+    },
+    {
+     "bounced": false,
+     "company": "Li, Rangel and Russell",
+     "contact_id": "agency-a-0052",
+     "estimates": [],
+     "first_reply_on": "2026-09-14",
+     "initial_sent": "2026-09-13",
+     "name": "Christopher Mason",
+     "suggested_on": "2026-09-07"
+    },
+    {
+     "after_action": false,
+     "company": "Davis, Poole and Hunter",
+     "contact_id": "agency-a-0053",
+     "estimates": [],
+     "name": "Pam Clark",
+     "suggested_on": "2026-09-08"
+    },
+    {
+     "after_action": true,
+     "company": "Anderson, Dorsey and Simpson",
+     "contact_id": "agency-a-0054",
+     "estimates": [],
+     "name": "Shari Hahn",
+     "suggested_on": "2026-09-08"
+    },
+    {
+     "bounced": false,
+     "company": "Mills, Shaffer and Watson",
+     "contact_id": "agency-a-0055",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-23",
+     "fu2_sent": "2026-10-07",
+     "initial_sent": "2026-09-09",
+     "name": "Amber Brock",
+     "suggested_on": "2026-09-09"
+    },
+    {
+     "bounced": false,
+     "company": "Carlson, Olson and Chase",
+     "contact_id": "agency-a-0056",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-24",
+     "fu2_sent": "2026-10-08",
+     "initial_sent": "2026-09-10",
+     "name": "David Jackson",
+     "suggested_on": "2026-09-09"
+    },
+    {
+     "bounced": false,
+     "company": "Hayes-Mitchell",
+     "contact_id": "agency-a-0057",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-26",
+     "initial_sent": "2026-09-12",
+     "name": "Robert Austin",
+     "suggested_on": "2026-09-10"
+    },
+    {
+     "bounced": false,
+     "company": "Coleman-Graves",
+     "contact_id": "agency-a-0058",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-24",
+     "initial_sent": "2026-09-10",
+     "name": "Kyle Herring",
+     "suggested_on": "2026-09-10"
+    },
+    {
+     "bounced": false,
+     "company": "Garrett, Bowers and Murphy",
+     "contact_id": "agency-a-0059",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-30",
+     "fu2_sent": "2026-10-14",
+     "initial_sent": "2026-09-16",
+     "name": "Daniel Taylor",
+     "suggested_on": "2026-09-11"
+    },
+    {
+     "bounced": false,
+     "company": "Maxwell-Todd",
+     "contact_id": "agency-a-0060",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-01",
+     "fu2_sent": "2026-10-15",
+     "initial_sent": "2026-09-17",
+     "name": "Paul Sawyer",
+     "suggested_on": "2026-09-11"
+    },
+    {
+     "bounced": false,
+     "company": "White, Aguirre and Cunningham",
+     "contact_id": "agency-a-0061",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-03",
+     "initial_sent": "2026-09-19",
+     "name": "Robert Oneill",
+     "suggested_on": "2026-09-14"
+    },
+    {
+     "bounced": false,
+     "company": "Rodriguez LLC",
+     "contact_id": "agency-a-0062",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-28",
+     "initial_sent": "2026-09-14",
+     "name": "Shannon Jefferson",
+     "suggested_on": "2026-09-14"
+    },
+    {
+     "bounced": false,
+     "company": "West, Pham and Horton",
+     "contact_id": "agency-a-0063",
+     "estimates": [],
+     "first_reply_on": "2026-09-21",
+     "initial_sent": "2026-09-20",
+     "name": "Brett Lawrence",
+     "suggested_on": "2026-09-15"
+    },
+    {
+     "bounced": false,
+     "company": "Dickerson LLC",
+     "contact_id": "agency-a-0064",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-01",
+     "initial_sent": "2026-09-17",
+     "name": "Nicholas Jordan",
+     "suggested_on": "2026-09-15"
+    },
+    {
+     "after_action": false,
+     "company": "Brown Inc",
+     "contact_id": "agency-a-0065",
+     "estimates": [],
+     "name": "Trevor Bauer",
+     "suggested_on": "2026-09-16"
+    },
+    {
+     "bounced": false,
+     "company": "Pruitt, Mullins and Cole",
+     "contact_id": "agency-a-0066",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-01",
+     "initial_sent": "2026-09-17",
+     "name": "Sarah Navarro",
+     "suggested_on": "2026-09-16"
+    },
+    {
+     "bounced": false,
+     "company": "Alexander-Brown",
+     "contact_id": "agency-a-0067",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-03",
+     "fu2_sent": "2026-10-17",
+     "initial_sent": "2026-09-19",
+     "name": "Scott Dominguez",
+     "suggested_on": "2026-09-17"
+    },
+    {
+     "bounced": false,
+     "company": "Anderson-Anderson",
+     "contact_id": "agency-a-0068",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-06",
+     "fu2_sent": "2026-10-20",
+     "initial_sent": "2026-09-22",
+     "name": "Dylan Ward",
+     "suggested_on": "2026-09-17"
+    },
+    {
+     "bounced": false,
+     "company": "Golden, Gray and Scott",
+     "contact_id": "agency-a-0069",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-03",
+     "fu2_sent": "2026-10-17",
+     "initial_sent": "2026-09-19",
+     "name": "Billy Jackson MD",
+     "suggested_on": "2026-09-18"
+    },
+    {
+     "after_action": false,
+     "company": "Bailey, Flores and Jones",
+     "contact_id": "agency-a-0070",
+     "estimates": [],
+     "name": "Virginia Davenport",
+     "suggested_on": "2026-09-18"
+    },
+    {
+     "after_action": true,
+     "company": "Perez Inc",
+     "contact_id": "agency-a-0071",
+     "estimates": [],
+     "name": "Mary Campbell",
+     "suggested_on": "2026-09-21"
+    },
+    {
+     "bounced": false,
+     "company": "Phelps-Conner",
+     "contact_id": "agency-a-0072",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-08",
+     "initial_sent": "2026-09-24",
+     "name": "Jonathan Tran DDS",
+     "suggested_on": "2026-09-21"
+    },
+    {
+     "bounced": false,
+     "company": "Wiley-Garcia",
+     "contact_id": "agency-a-0073",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-07",
+     "fu2_sent": "2026-10-21",
+     "initial_sent": "2026-09-23",
+     "name": "Philip Johnson",
+     "suggested_on": "2026-09-22"
+    },
+    {
+     "bounced": false,
+     "company": "Padilla-Martinez",
+     "contact_id": "agency-a-0074",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-12",
+     "fu2_sent": "2026-10-26",
+     "initial_sent": "2026-09-28",
+     "name": "David French",
+     "suggested_on": "2026-09-22"
+    },
+    {
+     "bounced": false,
+     "company": "Parker-Hill",
+     "contact_id": "agency-a-0075",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-07",
+     "fu2_sent": "2026-10-21",
+     "initial_sent": "2026-09-23",
+     "name": "Jennifer Bean",
+     "suggested_on": "2026-09-23"
+    },
+    {
+     "after_action": false,
+     "company": "Griffin-Patel",
+     "contact_id": "agency-a-0076",
+     "estimates": [],
+     "name": "Amanda Orozco",
+     "suggested_on": "2026-09-23"
+    },
+    {
+     "bounced": false,
+     "company": "Moss-Gonzalez",
+     "contact_id": "agency-a-0077",
+     "estimates": [],
+     "first_reply_on": "2026-09-28",
+     "initial_sent": "2026-09-25",
+     "name": "Christopher Jones",
+     "suggested_on": "2026-09-24"
+    },
+    {
+     "bounced": false,
+     "company": "Ward Ltd",
+     "contact_id": "agency-a-0078",
+     "estimates": [],
+     "first_reply_on": "2026-09-30",
+     "initial_sent": "2026-09-25",
+     "name": "Mary Hendricks",
+     "suggested_on": "2026-09-24"
+    },
+    {
+     "after_action": false,
+     "company": "Key PLC",
+     "contact_id": "agency-a-0079",
+     "estimates": [],
+     "name": "Karen Johnson",
+     "suggested_on": "2026-09-25"
+    },
+    {
+     "bounced": false,
+     "company": "Neal-Marsh",
+     "contact_id": "agency-a-0080",
+     "estimates": [],
+     "first_reply_on": "2026-10-12",
+     "fu1_sent": "2026-10-09",
+     "initial_sent": "2026-09-25",
+     "name": "Kelly Johnson",
+     "suggested_on": "2026-09-25"
+    },
+    {
+     "bounced": false,
+     "company": "Murray, Johnson and Edwards",
+     "contact_id": "agency-a-0081",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-16",
+     "initial_sent": "2026-10-02",
+     "name": "Valerie Martin",
+     "suggested_on": "2026-09-28"
+    },
+    {
+     "after_action": false,
+     "company": "Kelly, Fisher and Moreno",
+     "contact_id": "agency-a-0082",
+     "estimates": [],
+     "name": "Deborah Martinez",
+     "suggested_on": "2026-09-28"
+    },
+    {
+     "bounced": false,
+     "company": "Oneill, Taylor and Leon",
+     "contact_id": "agency-a-0083",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-09-30",
+     "name": "Lawrence Evans",
+     "suggested_on": "2026-09-29"
+    },
+    {
+     "after_action": false,
+     "company": "Hogan Group",
+     "contact_id": "agency-a-0084",
+     "estimates": [],
+     "name": "Kelly Fischer",
+     "suggested_on": "2026-09-29"
+    },
+    {
+     "bounced": false,
+     "company": "Hardy-Adams",
+     "contact_id": "agency-a-0085",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-17",
+     "initial_sent": "2026-10-03",
+     "name": "Kaylee Hart",
+     "suggested_on": "2026-09-30"
+    },
+    {
+     "after_action": true,
+     "company": "Hammond-Benson",
+     "contact_id": "agency-a-0086",
+     "estimates": [],
+     "name": "Kyle Snow",
+     "suggested_on": "2026-09-30"
+    },
+    {
+     "bounced": false,
+     "company": "Arnold Group",
+     "contact_id": "agency-a-0087",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-21",
+     "fu2_sent": "2026-11-04",
+     "initial_sent": "2026-10-07",
+     "name": "Michael Peters",
+     "suggested_on": "2026-10-01"
+    },
+    {
+     "bounced": false,
+     "company": "Marshall-Kim",
+     "contact_id": "agency-a-0088",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-10-01",
+     "name": "James Bryant",
+     "suggested_on": "2026-10-01"
+    },
+    {
+     "bounced": false,
+     "company": "Montgomery-Lewis",
+     "contact_id": "agency-a-0089",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-21",
+     "initial_sent": "2026-10-07",
+     "name": "Victor Thomas",
+     "suggested_on": "2026-10-02"
+    },
+    {
+     "bounced": false,
+     "company": "Garza-Smith",
+     "contact_id": "agency-a-0090",
+     "estimates": [],
+     "first_reply_on": "2026-10-21",
+     "fu1_sent": "2026-10-19",
+     "initial_sent": "2026-10-05",
+     "meeting_on": "2026-11-01",
+     "name": "Daniel Tate",
+     "referral_on": "2026-11-12",
+     "suggested_on": "2026-10-02"
+    },
+    {
+     "bounced": false,
+     "company": "Strong, Crawford and Smith",
+     "contact_id": "agency-a-0091",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-20",
+     "fu2_sent": "2026-11-03",
+     "initial_sent": "2026-10-06",
+     "name": "Katherine Carpenter",
+     "suggested_on": "2026-10-05"
+    },
+    {
+     "bounced": false,
+     "company": "Miller-Anderson",
+     "contact_id": "agency-a-0092",
+     "estimates": [
+      {
+       "on": "2026-11-18",
+       "value": 12000
+      }
+     ],
+     "first_reply_on": "2026-10-24",
+     "fu1_sent": "2026-10-23",
+     "initial_sent": "2026-10-09",
+     "meeting_on": "2026-11-04",
+     "name": "Lawrence Aguilar",
+     "proposal_on": "2026-11-18",
+     "suggested_on": "2026-10-05"
+    },
+    {
+     "bounced": false,
+     "company": "Stewart, Lambert and Wilson",
+     "contact_id": "agency-a-0093",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-25",
+     "initial_sent": "2026-10-11",
+     "name": "Thomas Cruz",
+     "suggested_on": "2026-10-06"
+    },
+    {
+     "bounced": false,
+     "company": "Turner Inc",
+     "contact_id": "agency-a-0094",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-21",
+     "fu2_sent": "2026-11-04",
+     "initial_sent": "2026-10-07",
+     "name": "Michael Taylor",
+     "suggested_on": "2026-10-06"
+    },
+    {
+     "bounced": false,
+     "company": "Lyons-Ferguson",
+     "contact_id": "agency-a-0095",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-10-11",
+     "name": "Valerie Hayes",
+     "suggested_on": "2026-10-07"
+    },
+    {
+     "bounced": false,
+     "company": "Weaver-Williams",
+     "contact_id": "agency-a-0096",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-25",
+     "initial_sent": "2026-10-11",
+     "name": "Kevin Parks",
+     "suggested_on": "2026-10-07"
+    },
+    {
+     "after_action": false,
+     "company": "Jefferson, Hess and Grant",
+     "contact_id": "agency-a-0097",
+     "estimates": [],
+     "name": "Eric Washington",
+     "suggested_on": "2026-10-08"
+    },
+    {
+     "bounced": false,
+     "company": "Gibson, Foster and Johnson",
+     "contact_id": "agency-a-0098",
+     "estimates": [],
+     "first_reply_on": "2026-11-09",
+     "fu1_sent": "2026-10-22",
+     "fu2_sent": "2026-11-05",
+     "initial_sent": "2026-10-08",
+     "name": "Mark Brown",
+     "suggested_on": "2026-10-08"
+    },
+    {
+     "bounced": false,
+     "company": "Smith Inc",
+     "contact_id": "agency-a-0099",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-10-09",
+     "name": "Rebecca Webb",
+     "suggested_on": "2026-10-09"
+    },
+    {
+     "bounced": false,
+     "company": "Aguilar Ltd",
+     "contact_id": "agency-a-0100",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-27",
+     "initial_sent": "2026-10-13",
+     "name": "Christopher Lambert",
+     "suggested_on": "2026-10-09"
+    },
+    {
+     "bounced": true,
+     "company": "Jefferson, Woodard and Johnson",
+     "contact_id": "agency-a-0101",
+     "estimates": [],
+     "initial_sent": "2026-10-12",
+     "name": "Dwayne Mcconnell",
+     "suggested_on": "2026-10-12"
+    },
+    {
+     "bounced": false,
+     "company": "Daniels LLC",
+     "contact_id": "agency-a-0102",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-27",
+     "fu2_sent": "2026-11-10",
+     "initial_sent": "2026-10-13",
+     "name": "Cody Smith",
+     "suggested_on": "2026-10-12"
+    },
+    {
+     "bounced": false,
+     "company": "West LLC",
+     "contact_id": "agency-a-0103",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-10-13",
+     "name": "Kristen Long",
+     "suggested_on": "2026-10-13"
+    },
+    {
+     "bounced": false,
+     "company": "Meyer Inc",
+     "contact_id": "agency-a-0104",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-29",
+     "fu2_sent": "2026-11-12",
+     "initial_sent": "2026-10-15",
+     "name": "Steven Armstrong",
+     "suggested_on": "2026-10-13"
+    },
+    {
+     "bounced": false,
+     "company": "Cruz Group",
+     "contact_id": "agency-a-0105",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-30",
+     "fu2_sent": "2026-11-13",
+     "initial_sent": "2026-10-16",
+     "name": "Anthony Baldwin",
+     "suggested_on": "2026-10-14"
+    },
+    {
+     "bounced": false,
+     "company": "Juarez, Oconnor and Palmer",
+     "contact_id": "agency-a-0106",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-10-19",
+     "name": "Joanna Brown",
+     "suggested_on": "2026-10-14"
+    },
+    {
+     "bounced": false,
+     "company": "Johnson and Sons",
+     "contact_id": "agency-a-0107",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-10-18",
+     "name": "James Arroyo",
+     "suggested_on": "2026-10-15"
+    },
+    {
+     "bounced": false,
+     "company": "Turner Group",
+     "contact_id": "agency-a-0108",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-31",
+     "initial_sent": "2026-10-17",
+     "name": "Emily Miller",
+     "suggested_on": "2026-10-15"
+    },
+    {
+     "bounced": false,
+     "company": "Bruce Ltd",
+     "contact_id": "agency-a-0109",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-10-18",
+     "name": "Barbara Bailey",
+     "suggested_on": "2026-10-16"
+    },
+    {
+     "bounced": false,
+     "company": "Bryan, James and Cherry",
+     "contact_id": "agency-a-0110",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-10-19",
+     "name": "Jacob Cooper",
+     "suggested_on": "2026-10-16"
+    },
+    {
+     "bounced": false,
+     "company": "Jones Group",
+     "contact_id": "agency-a-0111",
+     "estimates": [],
+     "first_reply_on": "2026-11-08",
+     "fu1_sent": "2026-11-05",
+     "initial_sent": "2026-10-22",
+     "meeting_on": "2026-11-12",
+     "name": "Timothy Campbell",
+     "proposal_on": null,
+     "suggested_on": "2026-10-19"
+    },
+    {
+     "bounced": false,
+     "company": "Hudson, Caldwell and Torres",
+     "contact_id": "agency-a-0112",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-10-24",
+     "name": "Walter Vasquez",
+     "suggested_on": "2026-10-19"
+    },
+    {
+     "after_action": false,
+     "company": "Bell PLC",
+     "contact_id": "agency-a-0113",
+     "estimates": [],
+     "name": "Keith Lynch MD",
+     "suggested_on": "2026-10-20"
+    },
+    {
+     "bounced": false,
+     "company": "Garcia, Morgan and Dunn",
+     "contact_id": "agency-a-0114",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-05",
+     "initial_sent": "2026-10-22",
+     "name": "Jennifer Perez",
+     "suggested_on": "2026-10-20"
+    },
+    {
+     "bounced": false,
+     "company": "Macdonald-Ortiz",
+     "contact_id": "agency-a-0115",
+     "estimates": [],
+     "first_reply_on": "2026-10-27",
+     "initial_sent": "2026-10-21",
+     "meeting_on": "2026-11-09",
+     "name": "Matthew Lang",
+     "suggested_on": "2026-10-21"
+    },
+    {
+     "bounced": false,
+     "company": "Brown, Pierce and Stone",
+     "contact_id": "agency-a-0116",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-07",
+     "initial_sent": "2026-10-24",
+     "name": "Douglas Lane",
+     "suggested_on": "2026-10-21"
+    },
+    {
+     "bounced": false,
+     "company": "Harrison LLC",
+     "contact_id": "agency-a-0117",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-05",
+     "fu2_sent": "2026-11-19",
+     "initial_sent": "2026-10-22",
+     "name": "Alicia Hood",
+     "suggested_on": "2026-10-22"
+    },
+    {
+     "bounced": false,
+     "company": "Adams and Sons",
+     "contact_id": "agency-a-0118",
+     "estimates": [],
+     "first_reply_on": "2026-11-20",
+     "fu1_sent": "2026-11-05",
+     "fu2_sent": "2026-11-19",
+     "initial_sent": "2026-10-22",
+     "meeting_on": null,
+     "name": "Keith Brown",
+     "suggested_on": "2026-10-22"
+    },
+    {
+     "bounced": false,
+     "company": "Roman PLC",
+     "contact_id": "agency-a-0119",
+     "estimates": [],
+     "first_reply_on": "2026-10-31",
+     "initial_sent": "2026-10-25",
+     "meeting_on": "2026-11-12",
+     "name": "Cody Williams",
+     "suggested_on": "2026-10-23"
+    },
+    {
+     "bounced": true,
+     "company": "Thomas, Phillips and Phillips",
+     "contact_id": "agency-a-0120",
+     "estimates": [],
+     "initial_sent": "2026-10-26",
+     "name": "Dawn Mayer",
+     "suggested_on": "2026-10-23"
+    },
+    {
+     "bounced": false,
+     "company": "Smith-Mills",
+     "contact_id": "agency-a-0121",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-15",
+     "initial_sent": "2026-11-01",
+     "name": "Jessica Pugh",
+     "suggested_on": "2026-10-26"
+    },
+    {
+     "bounced": false,
+     "company": "Long, Lewis and Willis",
+     "contact_id": "agency-a-0122",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-14",
+     "initial_sent": "2026-10-31",
+     "name": "Betty Lopez",
+     "suggested_on": "2026-10-26"
+    },
+    {
+     "bounced": false,
+     "company": "Harris, Delgado and Lang",
+     "contact_id": "agency-a-0123",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-14",
+     "initial_sent": "2026-10-31",
+     "name": "Dawn Kim",
+     "suggested_on": "2026-10-27"
+    },
+    {
+     "bounced": false,
+     "company": "Ferguson-Wood",
+     "contact_id": "agency-a-0124",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-12",
+     "initial_sent": "2026-10-29",
+     "name": "Kimberly Collins",
+     "suggested_on": "2026-10-27"
+    },
+    {
+     "bounced": false,
+     "company": "Murray-Cummings",
+     "contact_id": "agency-a-0125",
+     "estimates": [],
+     "first_reply_on": "2026-11-14",
+     "fu1_sent": "2026-11-13",
+     "initial_sent": "2026-10-30",
+     "meeting_on": "2026-11-20",
+     "name": "Jeff Robinson",
+     "suggested_on": "2026-10-28"
+    },
+    {
+     "bounced": false,
+     "company": "Rivera, Herrera and Williams",
+     "contact_id": "agency-a-0126",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-15",
+     "initial_sent": "2026-11-01",
+     "name": "Sarah Arias",
+     "suggested_on": "2026-10-28"
+    },
+    {
+     "bounced": false,
+     "company": "Raymond-Gonzalez",
+     "contact_id": "agency-a-0127",
+     "estimates": [],
+     "first_reply_on": "2026-11-03",
+     "initial_sent": "2026-11-01",
+     "meeting_on": "2026-11-14",
+     "name": "Brian Ross",
+     "proposal_on": null,
+     "suggested_on": "2026-10-29"
+    },
+    {
+     "bounced": false,
+     "company": "Farmer-Cox",
+     "contact_id": "agency-a-0128",
+     "estimates": [],
+     "first_reply_on": "2026-11-06",
+     "initial_sent": "2026-11-03",
+     "meeting_on": "2026-11-13",
+     "name": "Stephanie Flores",
+     "referral_on": null,
+     "suggested_on": "2026-10-29"
+    },
+    {
+     "bounced": false,
+     "company": "Martinez, Smith and Hernandez",
+     "contact_id": "agency-a-0129",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-18",
+     "initial_sent": "2026-11-04",
+     "name": "Roy Walker",
+     "suggested_on": "2026-10-30"
+    },
+    {
+     "bounced": false,
+     "company": "Moore-Blankenship",
+     "contact_id": "agency-a-0130",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-01",
+     "name": "Elizabeth Barnes",
+     "suggested_on": "2026-10-30"
+    },
+    {
+     "bounced": false,
+     "company": "Weaver-Rangel",
+     "contact_id": "agency-a-0131",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-19",
+     "initial_sent": "2026-11-05",
+     "name": "Amber Gentry",
+     "suggested_on": "2026-11-02"
+    },
+    {
+     "after_action": false,
+     "company": "Swanson-Montgomery",
+     "contact_id": "agency-a-0132",
+     "estimates": [],
+     "name": "Kyle Weber",
+     "suggested_on": "2026-11-02"
+    },
+    {
+     "bounced": false,
+     "company": "Patrick, Farmer and Walker",
+     "contact_id": "agency-a-0133",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-17",
+     "initial_sent": "2026-11-03",
+     "name": "Susan Howe",
+     "suggested_on": "2026-11-03"
+    },
+    {
+     "bounced": false,
+     "company": "Love-Bennett",
+     "contact_id": "agency-a-0134",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-07",
+     "name": "Wendy Irwin",
+     "suggested_on": "2026-11-03"
+    },
+    {
+     "bounced": false,
+     "company": "Williams-Valentine",
+     "contact_id": "agency-a-0135",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-07",
+     "name": "Nicholas Russell",
+     "suggested_on": "2026-11-04"
+    },
+    {
+     "after_action": false,
+     "company": "Clark PLC",
+     "contact_id": "agency-a-0136",
+     "estimates": [],
+     "name": "Kathleen Dunlap",
+     "suggested_on": "2026-11-04"
+    },
+    {
+     "bounced": false,
+     "company": "Mendoza, Jackson and Larson",
+     "contact_id": "agency-a-0137",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-10",
+     "name": "Marissa Jacobs",
+     "suggested_on": "2026-11-05"
+    },
+    {
+     "bounced": true,
+     "company": "Allen-Meza",
+     "contact_id": "agency-a-0138",
+     "estimates": [],
+     "initial_sent": "2026-11-10",
+     "name": "Matthew Freeman",
+     "suggested_on": "2026-11-05"
+    },
+    {
+     "bounced": false,
+     "company": "Martin, Castro and Horton",
+     "contact_id": "agency-a-0139",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-12",
+     "name": "Laura Burns",
+     "suggested_on": "2026-11-06"
+    },
+    {
+     "after_action": true,
+     "company": "Petersen, Middleton and Cardenas",
+     "contact_id": "agency-a-0140",
+     "estimates": [],
+     "name": "Mark Riley",
+     "suggested_on": "2026-11-06"
+    },
+    {
+     "bounced": false,
+     "company": "Phillips, Lozano and Copeland",
+     "contact_id": "agency-a-0141",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-11",
+     "name": "Carol Kaufman",
+     "suggested_on": "2026-11-09"
+    },
+    {
+     "bounced": false,
+     "company": "Massey, Williams and Ross",
+     "contact_id": "agency-a-0142",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-13",
+     "name": "Edward Allen",
+     "suggested_on": "2026-11-09"
+    },
+    {
+     "bounced": false,
+     "company": "Jones Ltd",
+     "contact_id": "agency-a-0143",
+     "estimates": [],
+     "first_reply_on": "2026-11-18",
+     "initial_sent": "2026-11-13",
+     "meeting_on": null,
+     "name": "Angela Jackson",
+     "suggested_on": "2026-11-10"
+    },
+    {
+     "bounced": false,
+     "company": "Nielsen Ltd",
+     "contact_id": "agency-a-0144",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-15",
+     "name": "David Cooper",
+     "suggested_on": "2026-11-10"
+    },
+    {
+     "bounced": false,
+     "company": "Welch-Walker",
+     "contact_id": "agency-a-0145",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-15",
+     "name": "Kathleen Walker",
+     "suggested_on": "2026-11-11"
+    },
+    {
+     "bounced": true,
+     "company": "Combs, Hicks and Fitzgerald",
+     "contact_id": "agency-a-0146",
+     "estimates": [],
+     "initial_sent": "2026-11-16",
+     "name": "Hunter Burnett",
+     "suggested_on": "2026-11-11"
+    },
+    {
+     "after_action": false,
+     "company": "Mitchell, Romero and Quinn",
+     "contact_id": "agency-a-0147",
+     "estimates": [],
+     "name": "William Harris",
+     "suggested_on": "2026-11-12"
+    },
+    {
+     "bounced": false,
+     "company": "Graham-Potter",
+     "contact_id": "agency-a-0148",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-16",
+     "name": "Jessica Perez",
+     "suggested_on": "2026-11-12"
+    },
+    {
+     "bounced": false,
+     "company": "King-Hill",
+     "contact_id": "agency-a-0149",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-16",
+     "name": "Brandon Daniels MD",
+     "suggested_on": "2026-11-13"
+    },
+    {
+     "after_action": false,
+     "company": "Robinson Inc",
+     "contact_id": "agency-a-0150",
+     "estimates": [],
+     "name": "David Butler MD",
+     "suggested_on": "2026-11-13"
+    },
+    {
+     "company": "Anderson-Jones",
+     "contact_id": "agency-a-0151",
+     "estimates": [],
+     "initial_sent": null,
+     "name": "Christopher Romero",
+     "suggested_on": "2026-11-16"
+    },
+    {
+     "bounced": false,
+     "company": "Powell, Chavez and Day",
+     "contact_id": "agency-a-0152",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-17",
+     "name": "Daniel Barron",
+     "suggested_on": "2026-11-16"
+    },
+    {
+     "bounced": false,
+     "company": "Barnes LLC",
+     "contact_id": "agency-a-0153",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-17",
+     "name": "Jennifer Ramsey",
+     "suggested_on": "2026-11-17"
+    },
+    {
+     "bounced": false,
+     "company": "Simpson, Diaz and Kim",
+     "contact_id": "agency-a-0154",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-18",
+     "name": "Judith Adams",
+     "suggested_on": "2026-11-17"
+    },
+    {
+     "company": "Davidson Inc",
+     "contact_id": "agency-a-0155",
+     "estimates": [],
+     "initial_sent": null,
+     "name": "Gina Hicks",
+     "suggested_on": "2026-11-18"
+    },
+    {
+     "after_action": false,
+     "company": "Brown PLC",
+     "contact_id": "agency-a-0156",
+     "estimates": [],
+     "name": "Sandra Meyer",
+     "suggested_on": "2026-11-18"
+    },
+    {
+     "bounced": false,
+     "company": "Poole Group",
+     "contact_id": "agency-a-0157",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-20",
+     "name": "David Jackson",
+     "suggested_on": "2026-11-19"
+    },
+    {
+     "company": "Norris-Rodriguez",
+     "contact_id": "agency-a-0158",
+     "estimates": [],
+     "initial_sent": null,
+     "name": "Mr. Tyler Hawkins",
+     "suggested_on": "2026-11-19"
+    },
+    {
+     "company": "Wilson-Page",
+     "contact_id": "agency-a-0159",
+     "estimates": [],
+     "initial_sent": null,
+     "name": "Erica Hubbard",
+     "suggested_on": "2026-11-20"
+    },
+    {
+     "company": "Adkins Group",
+     "contact_id": "agency-a-0160",
+     "estimates": [],
+     "initial_sent": null,
+     "name": "Logan Mclean DVM",
+     "suggested_on": "2026-11-20"
+    }
+   ],
+   "name": "Northwind Video Co. (fictional)",
+   "sessions": [
+    {
+     "added_pct": 16.7,
+     "kept_pct": 65.7,
+     "seconds": 212,
+     "sent_on": "2026-08-07"
+    },
+    {
+     "added_pct": 14.2,
+     "kept_pct": 84.2,
+     "seconds": 99,
+     "sent_on": "2026-08-06"
+    },
+    {
+     "added_pct": 17.1,
+     "kept_pct": 65.9,
+     "seconds": 170,
+     "sent_on": "2026-08-09"
+    },
+    {
+     "added_pct": 17.8,
+     "kept_pct": 72.1,
+     "seconds": 509,
+     "sent_on": "2026-08-07"
+    },
+    {
+     "added_pct": 21.2,
+     "kept_pct": 76.7,
+     "seconds": 182,
+     "sent_on": "2026-08-07"
+    },
+    {
+     "added_pct": 16.0,
+     "kept_pct": 85.1,
+     "seconds": 193,
+     "sent_on": "2026-08-09"
+    },
+    {
+     "added_pct": 9.4,
+     "kept_pct": 98.8,
+     "seconds": 198,
+     "sent_on": "2026-08-09"
+    },
+    {
+     "added_pct": 25.5,
+     "kept_pct": 72.3,
+     "seconds": 164,
+     "sent_on": "2026-08-08"
+    },
+    {
+     "added_pct": 22.8,
+     "kept_pct": 67.9,
+     "seconds": 147,
+     "sent_on": "2026-08-07"
+    },
+    {
+     "added_pct": 29.4,
+     "kept_pct": 71.7,
+     "seconds": 161,
+     "sent_on": "2026-08-07"
+    },
+    {
+     "added_pct": 13.1,
+     "kept_pct": 79.6,
+     "seconds": null,
+     "sent_on": "2026-08-12"
+    },
+    {
+     "added_pct": 6.7,
+     "kept_pct": 79.8,
+     "seconds": 141,
+     "sent_on": "2026-08-13"
+    },
+    {
+     "added_pct": 25.5,
+     "kept_pct": 78.7,
+     "seconds": null,
+     "sent_on": "2026-08-14"
+    },
+    {
+     "added_pct": 22.9,
+     "kept_pct": 63.9,
+     "seconds": 215,
+     "sent_on": "2026-08-15"
+    },
+    {
+     "added_pct": 11.6,
+     "kept_pct": 74.4,
+     "seconds": 106,
+     "sent_on": "2026-08-15"
+    },
+    {
+     "added_pct": 21.6,
+     "kept_pct": 77.9,
+     "seconds": 144,
+     "sent_on": "2026-08-19"
+    },
+    {
+     "added_pct": 17.7,
+     "kept_pct": 86.6,
+     "seconds": 149,
+     "sent_on": "2026-08-16"
+    },
+    {
+     "added_pct": 20.1,
+     "kept_pct": 79.6,
+     "seconds": 388,
+     "sent_on": "2026-08-18"
+    },
+    {
+     "added_pct": 9.6,
+     "kept_pct": 85.2,
+     "seconds": 331,
+     "sent_on": "2026-08-20"
+    },
+    {
+     "added_pct": 20.6,
+     "kept_pct": 75.5,
+     "seconds": 159,
+     "sent_on": "2026-08-22"
+    },
+    {
+     "added_pct": 16.2,
+     "kept_pct": 91.9,
+     "seconds": 549,
+     "sent_on": "2026-08-21"
+    },
+    {
+     "added_pct": 17.2,
+     "kept_pct": 66.7,
+     "seconds": 110,
+     "sent_on": "2026-08-22"
+    },
+    {
+     "added_pct": 20.2,
+     "kept_pct": 76.0,
+     "seconds": 293,
+     "sent_on": "2026-08-20"
+    },
+    {
+     "added_pct": 8.7,
+     "kept_pct": 65.0,
+     "seconds": 249,
+     "sent_on": "2026-08-24"
+    },
+    {
+     "added_pct": 16.5,
+     "kept_pct": 96.5,
+     "seconds": 243,
+     "sent_on": "2026-08-25"
+    },
+    {
+     "added_pct": 22.0,
+     "kept_pct": 57.4,
+     "seconds": null,
+     "sent_on": "2026-08-24"
+    },
+    {
+     "added_pct": 22.8,
+     "kept_pct": 73.4,
+     "seconds": 350,
+     "sent_on": "2026-08-24"
+    },
+    {
+     "added_pct": 27.2,
+     "kept_pct": 81.9,
+     "seconds": 232,
+     "sent_on": "2026-08-30"
+    },
+    {
+     "added_pct": 14.3,
+     "kept_pct": 69.9,
+     "seconds": null,
+     "sent_on": "2026-08-30"
+    },
+    {
+     "added_pct": 7.6,
+     "kept_pct": 55.3,
+     "seconds": null,
+     "sent_on": "2026-08-31"
+    },
+    {
+     "added_pct": 13.9,
+     "kept_pct": 65.4,
+     "seconds": 199,
+     "sent_on": "2026-08-31"
+    },
+    {
+     "added_pct": 20.0,
+     "kept_pct": 78.0,
+     "seconds": 146,
+     "sent_on": "2026-08-29"
+    },
+    {
+     "added_pct": 15.6,
+     "kept_pct": 81.5,
+     "seconds": 159,
+     "sent_on": "2026-08-29"
+    },
+    {
+     "added_pct": 16.7,
+     "kept_pct": 71.7,
+     "seconds": 145,
+     "sent_on": "2026-09-01"
+    },
+    {
+     "added_pct": 16.3,
+     "kept_pct": 76.8,
+     "seconds": 109,
+     "sent_on": "2026-09-06"
+    },
+    {
+     "added_pct": 11.1,
+     "kept_pct": 88.7,
+     "seconds": 366,
+     "sent_on": "2026-09-06"
+    },
+    {
+     "added_pct": 11.9,
+     "kept_pct": 65.1,
+     "seconds": 304,
+     "sent_on": "2026-09-07"
+    },
+    {
+     "added_pct": 20.6,
+     "kept_pct": 69.8,
+     "seconds": 122,
+     "sent_on": "2026-09-05"
+    },
+    {
+     "added_pct": 16.8,
+     "kept_pct": 81.6,
+     "seconds": 248,
+     "sent_on": "2026-09-02"
+    },
+    {
+     "added_pct": 6.9,
+     "kept_pct": 63.5,
+     "seconds": 184,
+     "sent_on": "2026-09-03"
+    },
+    {
+     "added_pct": 13.1,
+     "kept_pct": 76.9,
+     "seconds": 179,
+     "sent_on": "2026-09-04"
+    },
+    {
+     "added_pct": 17.4,
+     "kept_pct": 90.4,
+     "seconds": 209,
+     "sent_on": "2026-09-08"
+    },
+    {
+     "added_pct": 18.1,
+     "kept_pct": 56.7,
+     "seconds": 170,
+     "sent_on": "2026-09-09"
+    },
+    {
+     "added_pct": 24.9,
+     "kept_pct": 71.6,
+     "seconds": 120,
+     "sent_on": "2026-09-09"
+    },
+    {
+     "added_pct": 15.7,
+     "kept_pct": 74.5,
+     "seconds": 186,
+     "sent_on": "2026-09-13"
+    },
+    {
+     "added_pct": 22.2,
+     "kept_pct": 63.6,
+     "seconds": 251,
+     "sent_on": "2026-09-13"
+    },
+    {
+     "added_pct": 32.8,
+     "kept_pct": 67.8,
+     "seconds": 279,
+     "sent_on": "2026-09-09"
+    },
+    {
+     "added_pct": 22.8,
+     "kept_pct": 96.0,
+     "seconds": 214,
+     "sent_on": "2026-09-10"
+    },
+    {
+     "added_pct": 19.1,
+     "kept_pct": 68.6,
+     "seconds": 121,
+     "sent_on": "2026-09-12"
+    },
+    {
+     "added_pct": 19.1,
+     "kept_pct": 67.3,
+     "seconds": null,
+     "sent_on": "2026-09-10"
+    },
+    {
+     "added_pct": 17.2,
+     "kept_pct": 78.0,
+     "seconds": 100,
+     "sent_on": "2026-09-16"
+    },
+    {
+     "added_pct": 17.8,
+     "kept_pct": 73.2,
+     "seconds": 588,
+     "sent_on": "2026-09-17"
+    },
+    {
+     "added_pct": 20.0,
+     "kept_pct": 80.3,
+     "seconds": null,
+     "sent_on": "2026-09-19"
+    },
+    {
+     "added_pct": 14.5,
+     "kept_pct": 63.2,
+     "seconds": 396,
+     "sent_on": "2026-09-14"
+    },
+    {
+     "added_pct": 17.6,
+     "kept_pct": 65.1,
+     "seconds": 174,
+     "sent_on": "2026-09-20"
+    },
+    {
+     "added_pct": 17.2,
+     "kept_pct": 79.4,
+     "seconds": 249,
+     "sent_on": "2026-09-17"
+    },
+    {
+     "added_pct": 18.4,
+     "kept_pct": 88.0,
+     "seconds": 289,
+     "sent_on": "2026-09-17"
+    },
+    {
+     "added_pct": 11.1,
+     "kept_pct": 68.6,
+     "seconds": 174,
+     "sent_on": "2026-09-19"
+    },
+    {
+     "added_pct": 20.9,
+     "kept_pct": 91.5,
+     "seconds": 138,
+     "sent_on": "2026-09-22"
+    },
+    {
+     "added_pct": 13.4,
+     "kept_pct": 77.7,
+     "seconds": 218,
+     "sent_on": "2026-09-19"
+    },
+    {
+     "added_pct": 14.8,
+     "kept_pct": 81.4,
+     "seconds": 462,
+     "sent_on": "2026-09-24"
+    },
+    {
+     "added_pct": 16.1,
+     "kept_pct": 65.5,
+     "seconds": 190,
+     "sent_on": "2026-09-23"
+    },
+    {
+     "added_pct": 1.9,
+     "kept_pct": 72.8,
+     "seconds": 172,
+     "sent_on": "2026-09-28"
+    },
+    {
+     "added_pct": 19.5,
+     "kept_pct": 92.6,
+     "seconds": 149,
+     "sent_on": "2026-09-23"
+    },
+    {
+     "added_pct": 8.3,
+     "kept_pct": 64.5,
+     "seconds": 164,
+     "sent_on": "2026-09-25"
+    },
+    {
+     "added_pct": 18.7,
+     "kept_pct": 77.3,
+     "seconds": 120,
+     "sent_on": "2026-09-25"
+    },
+    {
+     "added_pct": 7.2,
+     "kept_pct": 73.3,
+     "seconds": 194,
+     "sent_on": "2026-09-25"
+    },
+    {
+     "added_pct": 17.1,
+     "kept_pct": 67.5,
+     "seconds": 203,
+     "sent_on": "2026-10-02"
+    },
+    {
+     "added_pct": 15.1,
+     "kept_pct": 66.2,
+     "seconds": 318,
+     "sent_on": "2026-09-30"
+    },
+    {
+     "added_pct": 16.7,
+     "kept_pct": 80.3,
+     "seconds": 108,
+     "sent_on": "2026-10-03"
+    },
+    {
+     "added_pct": 27.1,
+     "kept_pct": 70.9,
+     "seconds": 135,
+     "sent_on": "2026-10-07"
+    },
+    {
+     "added_pct": 17.5,
+     "kept_pct": 68.9,
+     "seconds": 233,
+     "sent_on": "2026-10-01"
+    },
+    {
+     "added_pct": 14.6,
+     "kept_pct": 78.6,
+     "seconds": 243,
+     "sent_on": "2026-10-07"
+    },
+    {
+     "added_pct": 11.9,
+     "kept_pct": 80.4,
+     "seconds": 139,
+     "sent_on": "2026-10-05"
+    },
+    {
+     "added_pct": 23.9,
+     "kept_pct": 75.3,
+     "seconds": 280,
+     "sent_on": "2026-10-06"
+    },
+    {
+     "added_pct": 15.1,
+     "kept_pct": 78.3,
+     "seconds": 144,
+     "sent_on": "2026-10-09"
+    },
+    {
+     "added_pct": 11.7,
+     "kept_pct": 71.9,
+     "seconds": 207,
+     "sent_on": "2026-10-11"
+    },
+    {
+     "added_pct": 17.1,
+     "kept_pct": 61.1,
+     "seconds": 256,
+     "sent_on": "2026-10-07"
+    },
+    {
+     "added_pct": 23.4,
+     "kept_pct": 71.1,
+     "seconds": null,
+     "sent_on": "2026-10-11"
+    },
+    {
+     "added_pct": 1.5,
+     "kept_pct": 75.9,
+     "seconds": 362,
+     "sent_on": "2026-10-11"
+    },
+    {
+     "added_pct": 16.2,
+     "kept_pct": 78.9,
+     "seconds": 172,
+     "sent_on": "2026-10-08"
+    },
+    {
+     "added_pct": 9.1,
+     "kept_pct": 87.8,
+     "seconds": 238,
+     "sent_on": "2026-10-09"
+    },
+    {
+     "added_pct": 13.8,
+     "kept_pct": 68.2,
+     "seconds": 259,
+     "sent_on": "2026-10-13"
+    },
+    {
+     "added_pct": 18.7,
+     "kept_pct": 57.9,
+     "seconds": null,
+     "sent_on": "2026-10-12"
+    },
+    {
+     "added_pct": 18.4,
+     "kept_pct": 84.6,
+     "seconds": 227,
+     "sent_on": "2026-10-13"
+    },
+    {
+     "added_pct": 16.8,
+     "kept_pct": 72.1,
+     "seconds": 160,
+     "sent_on": "2026-10-13"
+    },
+    {
+     "added_pct": 20.1,
+     "kept_pct": 60.1,
+     "seconds": 214,
+     "sent_on": "2026-10-15"
+    },
+    {
+     "added_pct": 19.9,
+     "kept_pct": 78.1,
+     "seconds": 212,
+     "sent_on": "2026-10-16"
+    },
+    {
+     "added_pct": 2.4,
+     "kept_pct": 63.1,
+     "seconds": 151,
+     "sent_on": "2026-10-19"
+    },
+    {
+     "added_pct": 17.8,
+     "kept_pct": 70.9,
+     "seconds": 226,
+     "sent_on": "2026-10-18"
+    },
+    {
+     "added_pct": 16.0,
+     "kept_pct": 73.6,
+     "seconds": null,
+     "sent_on": "2026-10-17"
+    },
+    {
+     "added_pct": 15.5,
+     "kept_pct": 75.9,
+     "seconds": 240,
+     "sent_on": "2026-10-18"
+    },
+    {
+     "added_pct": 17.9,
+     "kept_pct": 86.2,
+     "seconds": 218,
+     "sent_on": "2026-10-19"
+    },
+    {
+     "added_pct": 26.3,
+     "kept_pct": 75.1,
+     "seconds": 112,
+     "sent_on": "2026-10-22"
+    },
+    {
+     "added_pct": 14.0,
+     "kept_pct": 87.4,
+     "seconds": 163,
+     "sent_on": "2026-10-24"
+    },
+    {
+     "added_pct": 10.3,
+     "kept_pct": 71.7,
+     "seconds": 130,
+     "sent_on": "2026-10-22"
+    },
+    {
+     "added_pct": 12.4,
+     "kept_pct": 72.5,
+     "seconds": 110,
+     "sent_on": "2026-10-21"
+    },
+    {
+     "added_pct": 11.4,
+     "kept_pct": 68.2,
+     "seconds": 223,
+     "sent_on": "2026-10-24"
+    },
+    {
+     "added_pct": 20.1,
+     "kept_pct": 71.1,
+     "seconds": 116,
+     "sent_on": "2026-10-22"
+    },
+    {
+     "added_pct": 22.7,
+     "kept_pct": 76.5,
+     "seconds": 204,
+     "sent_on": "2026-10-22"
+    },
+    {
+     "added_pct": 27.7,
+     "kept_pct": 67.0,
+     "seconds": null,
+     "sent_on": "2026-10-25"
+    },
+    {
+     "added_pct": 16.1,
+     "kept_pct": 62.8,
+     "seconds": 325,
+     "sent_on": "2026-10-26"
+    },
+    {
+     "added_pct": 14.0,
+     "kept_pct": 70.3,
+     "seconds": 158,
+     "sent_on": "2026-11-01"
+    },
+    {
+     "added_pct": 26.9,
+     "kept_pct": 80.2,
+     "seconds": 189,
+     "sent_on": "2026-10-31"
+    },
+    {
+     "added_pct": 24.6,
+     "kept_pct": 68.8,
+     "seconds": 251,
+     "sent_on": "2026-10-31"
+    },
+    {
+     "added_pct": 13.1,
+     "kept_pct": 76.5,
+     "seconds": 375,
+     "sent_on": "2026-10-29"
+    },
+    {
+     "added_pct": 25.4,
+     "kept_pct": 65.5,
+     "seconds": null,
+     "sent_on": "2026-10-30"
+    },
+    {
+     "added_pct": 13.7,
+     "kept_pct": 56.8,
+     "seconds": 126,
+     "sent_on": "2026-11-01"
+    },
+    {
+     "added_pct": 21.6,
+     "kept_pct": 70.6,
+     "seconds": 258,
+     "sent_on": "2026-11-01"
+    },
+    {
+     "added_pct": 22.2,
+     "kept_pct": 78.3,
+     "seconds": null,
+     "sent_on": "2026-11-03"
+    },
+    {
+     "added_pct": 23.0,
+     "kept_pct": 79.4,
+     "seconds": null,
+     "sent_on": "2026-11-04"
+    },
+    {
+     "added_pct": 19.6,
+     "kept_pct": 71.3,
+     "seconds": 169,
+     "sent_on": "2026-11-01"
+    },
+    {
+     "added_pct": 10.9,
+     "kept_pct": 83.1,
+     "seconds": 184,
+     "sent_on": "2026-11-05"
+    },
+    {
+     "added_pct": 14.2,
+     "kept_pct": 70.6,
+     "seconds": 339,
+     "sent_on": "2026-11-03"
+    },
+    {
+     "added_pct": 20.2,
+     "kept_pct": 79.5,
+     "seconds": 191,
+     "sent_on": "2026-11-07"
+    },
+    {
+     "added_pct": 22.8,
+     "kept_pct": 68.9,
+     "seconds": 275,
+     "sent_on": "2026-11-07"
+    },
+    {
+     "added_pct": 12.2,
+     "kept_pct": 75.8,
+     "seconds": 162,
+     "sent_on": "2026-11-10"
+    },
+    {
+     "added_pct": 27.1,
+     "kept_pct": 67.8,
+     "seconds": 94,
+     "sent_on": "2026-11-10"
+    },
+    {
+     "added_pct": 20.4,
+     "kept_pct": 80.2,
+     "seconds": 213,
+     "sent_on": "2026-11-12"
+    },
+    {
+     "added_pct": 25.1,
+     "kept_pct": 80.6,
+     "seconds": 276,
+     "sent_on": "2026-11-11"
+    },
+    {
+     "added_pct": 22.6,
+     "kept_pct": 56.8,
+     "seconds": 77,
+     "sent_on": "2026-11-13"
+    },
+    {
+     "added_pct": 15.8,
+     "kept_pct": 76.4,
+     "seconds": null,
+     "sent_on": "2026-11-13"
+    },
+    {
+     "added_pct": 11.2,
+     "kept_pct": 94.1,
+     "seconds": 131,
+     "sent_on": "2026-11-15"
+    },
+    {
+     "added_pct": 17.7,
+     "kept_pct": 91.2,
+     "seconds": 242,
+     "sent_on": "2026-11-15"
+    },
+    {
+     "added_pct": 1.3,
+     "kept_pct": 75.4,
+     "seconds": 260,
+     "sent_on": "2026-11-16"
+    },
+    {
+     "added_pct": 28.6,
+     "kept_pct": 76.3,
+     "seconds": 144,
+     "sent_on": "2026-11-16"
+    },
+    {
+     "added_pct": 20.6,
+     "kept_pct": 76.2,
+     "seconds": 94,
+     "sent_on": "2026-11-16"
+    },
+    {
+     "added_pct": 8.0,
+     "kept_pct": 78.0,
+     "seconds": null,
+     "sent_on": "2026-11-17"
+    },
+    {
+     "added_pct": 17.4,
+     "kept_pct": 87.7,
+     "seconds": 251,
+     "sent_on": "2026-11-17"
+    },
+    {
+     "added_pct": 15.8,
+     "kept_pct": 70.4,
+     "seconds": 178,
+     "sent_on": "2026-11-18"
+    },
+    {
+     "added_pct": 28.0,
+     "kept_pct": 84.4,
+     "seconds": 98,
+     "sent_on": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "agency_id": "agency-b",
+   "contacts": [
+    {
+     "bounced": true,
+     "company": "Johnson-Walsh",
+     "contact_id": "agency-b-0001",
+     "estimates": [],
+     "initial_sent": "2026-08-05",
+     "name": "Emily Watson",
+     "suggested_on": "2026-08-03"
+    },
+    {
+     "after_action": false,
+     "company": "Long LLC",
+     "contact_id": "agency-b-0002",
+     "estimates": [],
+     "name": "Eddie Cisneros",
+     "suggested_on": "2026-08-03"
+    },
+    {
+     "after_action": false,
+     "company": "Martinez-Brown",
+     "contact_id": "agency-b-0003",
+     "estimates": [],
+     "name": "Sarah Jones",
+     "suggested_on": "2026-08-04"
+    },
+    {
+     "bounced": false,
+     "company": "Mcneil-Costa",
+     "contact_id": "agency-b-0004",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-08-21",
+     "initial_sent": "2026-08-07",
+     "name": "Anthony Torres",
+     "suggested_on": "2026-08-04"
+    },
+    {
+     "after_action": false,
+     "company": "Boyer Inc",
+     "contact_id": "agency-b-0005",
+     "estimates": [],
+     "name": "Dawn Stone",
+     "suggested_on": "2026-08-05"
+    },
+    {
+     "bounced": false,
+     "company": "Jones, Anderson and Durham",
+     "contact_id": "agency-b-0006",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-08-24",
+     "initial_sent": "2026-08-10",
+     "name": "Jacqueline Clark",
+     "suggested_on": "2026-08-05"
+    },
+    {
+     "bounced": false,
+     "company": "Clarke, Bowman and Ford",
+     "contact_id": "agency-b-0007",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-08-21",
+     "initial_sent": "2026-08-07",
+     "name": "Amanda Johnson",
+     "suggested_on": "2026-08-06"
+    },
+    {
+     "bounced": false,
+     "company": "Sherman-Graham",
+     "contact_id": "agency-b-0008",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-08-22",
+     "initial_sent": "2026-08-08",
+     "name": "Tom Mcdonald",
+     "suggested_on": "2026-08-06"
+    },
+    {
+     "after_action": false,
+     "company": "Porter and Sons",
+     "contact_id": "agency-b-0009",
+     "estimates": [],
+     "name": "Amanda Day",
+     "suggested_on": "2026-08-07"
+    },
+    {
+     "bounced": false,
+     "company": "Castillo Group",
+     "contact_id": "agency-b-0010",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-08-10",
+     "name": "Jeremy Smith",
+     "suggested_on": "2026-08-07"
+    },
+    {
+     "bounced": true,
+     "company": "Dean Inc",
+     "contact_id": "agency-b-0011",
+     "estimates": [],
+     "initial_sent": "2026-08-13",
+     "name": "Norma Saunders",
+     "suggested_on": "2026-08-10"
+    },
+    {
+     "bounced": false,
+     "company": "Garza-Glenn",
+     "contact_id": "agency-b-0012",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-08-24",
+     "initial_sent": "2026-08-10",
+     "name": "Michelle Sanchez",
+     "suggested_on": "2026-08-10"
+    },
+    {
+     "after_action": false,
+     "company": "Wong-Hays",
+     "contact_id": "agency-b-0013",
+     "estimates": [],
+     "name": "Gabrielle Martin",
+     "suggested_on": "2026-08-11"
+    },
+    {
+     "bounced": false,
+     "company": "Young Group",
+     "contact_id": "agency-b-0014",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-08-28",
+     "fu2_sent": "2026-09-11",
+     "initial_sent": "2026-08-14",
+     "name": "Christopher Lee",
+     "suggested_on": "2026-08-11"
+    },
+    {
+     "bounced": false,
+     "company": "Bell-Thomas",
+     "contact_id": "agency-b-0015",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-08-29",
+     "fu2_sent": "2026-09-12",
+     "initial_sent": "2026-08-15",
+     "name": "Stephanie Davila",
+     "suggested_on": "2026-08-12"
+    },
+    {
+     "after_action": false,
+     "company": "Thompson Ltd",
+     "contact_id": "agency-b-0016",
+     "estimates": [],
+     "name": "Kelsey Roberts",
+     "suggested_on": "2026-08-12"
+    },
+    {
+     "bounced": false,
+     "company": "White, Long and Smith",
+     "contact_id": "agency-b-0017",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-08-13",
+     "name": "Christopher Davis",
+     "suggested_on": "2026-08-13"
+    },
+    {
+     "after_action": false,
+     "company": "Singh, Rojas and Moore",
+     "contact_id": "agency-b-0018",
+     "estimates": [],
+     "name": "Benjamin Henderson",
+     "suggested_on": "2026-08-13"
+    },
+    {
+     "bounced": false,
+     "company": "Graves-Johnson",
+     "contact_id": "agency-b-0019",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-08-14",
+     "name": "Dr. Amy Wallace",
+     "suggested_on": "2026-08-14"
+    },
+    {
+     "bounced": false,
+     "company": "Hudson-Avery",
+     "contact_id": "agency-b-0020",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-01",
+     "fu2_sent": "2026-09-15",
+     "initial_sent": "2026-08-18",
+     "name": "Megan Clarke",
+     "suggested_on": "2026-08-14"
+    },
+    {
+     "after_action": false,
+     "company": "Kramer-Davis",
+     "contact_id": "agency-b-0021",
+     "estimates": [],
+     "name": "Shelley Stone",
+     "suggested_on": "2026-08-17"
+    },
+    {
+     "after_action": false,
+     "company": "Rubio, Jones and Harris",
+     "contact_id": "agency-b-0022",
+     "estimates": [],
+     "name": "Dawn Williams",
+     "suggested_on": "2026-08-17"
+    },
+    {
+     "bounced": false,
+     "company": "Haynes Group",
+     "contact_id": "agency-b-0023",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-05",
+     "initial_sent": "2026-08-22",
+     "name": "Adam Barnes",
+     "suggested_on": "2026-08-18"
+    },
+    {
+     "after_action": false,
+     "company": "Bird-Clark",
+     "contact_id": "agency-b-0024",
+     "estimates": [],
+     "name": "Jennifer King",
+     "suggested_on": "2026-08-18"
+    },
+    {
+     "after_action": false,
+     "company": "Flowers-Benitez",
+     "contact_id": "agency-b-0025",
+     "estimates": [],
+     "name": "Timothy Cooper",
+     "suggested_on": "2026-08-19"
+    },
+    {
+     "bounced": false,
+     "company": "Kennedy LLC",
+     "contact_id": "agency-b-0026",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-08-22",
+     "name": "Tracy Carpenter",
+     "suggested_on": "2026-08-19"
+    },
+    {
+     "bounced": true,
+     "company": "Horton and Sons",
+     "contact_id": "agency-b-0027",
+     "estimates": [],
+     "initial_sent": "2026-08-20",
+     "name": "Jerry Keith",
+     "suggested_on": "2026-08-20"
+    },
+    {
+     "after_action": false,
+     "company": "Guerrero-Logan",
+     "contact_id": "agency-b-0028",
+     "estimates": [],
+     "name": "Sarah Valenzuela",
+     "suggested_on": "2026-08-20"
+    },
+    {
+     "bounced": false,
+     "company": "Greene-Zamora",
+     "contact_id": "agency-b-0029",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-08-21",
+     "name": "Lori Fields",
+     "suggested_on": "2026-08-21"
+    },
+    {
+     "bounced": false,
+     "company": "Schmidt-Mccullough",
+     "contact_id": "agency-b-0030",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-08-24",
+     "name": "Stacey Martinez",
+     "suggested_on": "2026-08-21"
+    },
+    {
+     "bounced": false,
+     "company": "Flores-Simpson",
+     "contact_id": "agency-b-0031",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-08-25",
+     "name": "Emily Murphy",
+     "suggested_on": "2026-08-24"
+    },
+    {
+     "after_action": true,
+     "company": "Martin, Patrick and Stewart",
+     "contact_id": "agency-b-0032",
+     "estimates": [],
+     "name": "Kelly Alvarez",
+     "suggested_on": "2026-08-24"
+    },
+    {
+     "bounced": false,
+     "company": "Pacheco-Garcia",
+     "contact_id": "agency-b-0033",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-12",
+     "fu2_sent": "2026-09-26",
+     "initial_sent": "2026-08-29",
+     "name": "Kelly Park",
+     "suggested_on": "2026-08-25"
+    },
+    {
+     "bounced": false,
+     "company": "Bauer, Davis and Carroll",
+     "contact_id": "agency-b-0034",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-09",
+     "initial_sent": "2026-08-26",
+     "name": "Anthony Jimenez",
+     "suggested_on": "2026-08-25"
+    },
+    {
+     "bounced": false,
+     "company": "Brewer, Hampton and Jones",
+     "contact_id": "agency-b-0035",
+     "estimates": [
+      {
+       "on": "2026-09-16",
+       "value": 25000
+      },
+      {
+       "on": "2026-09-25",
+       "value": 21250
+      }
+     ],
+     "first_reply_on": "2026-09-02",
+     "initial_sent": "2026-08-28",
+     "meeting_on": "2026-09-07",
+     "name": "Daniel Cole",
+     "proposal_on": "2026-09-16",
+     "suggested_on": "2026-08-26"
+    },
+    {
+     "after_action": false,
+     "company": "Anderson-Farmer",
+     "contact_id": "agency-b-0036",
+     "estimates": [],
+     "name": "Michael Perry",
+     "suggested_on": "2026-08-26"
+    },
+    {
+     "after_action": false,
+     "company": "Velasquez, Daniels and Ortega",
+     "contact_id": "agency-b-0037",
+     "estimates": [],
+     "name": "Philip Olson",
+     "suggested_on": "2026-08-27"
+    },
+    {
+     "bounced": false,
+     "company": "Mccarty-Logan",
+     "contact_id": "agency-b-0038",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-09-02",
+     "name": "Brenda Flores",
+     "suggested_on": "2026-08-27"
+    },
+    {
+     "bounced": false,
+     "company": "Mcknight Inc",
+     "contact_id": "agency-b-0039",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-15",
+     "fu2_sent": "2026-09-29",
+     "initial_sent": "2026-09-01",
+     "name": "James Hayes",
+     "suggested_on": "2026-08-28"
+    },
+    {
+     "after_action": true,
+     "company": "Farrell-Stephens",
+     "contact_id": "agency-b-0040",
+     "estimates": [],
+     "name": "David Ray",
+     "suggested_on": "2026-08-28"
+    },
+    {
+     "bounced": false,
+     "company": "Suarez, Tran and Smith",
+     "contact_id": "agency-b-0041",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-09-03",
+     "name": "Charles Castro",
+     "suggested_on": "2026-08-31"
+    },
+    {
+     "after_action": false,
+     "company": "Hayes-Turner",
+     "contact_id": "agency-b-0042",
+     "estimates": [],
+     "name": "Benjamin Green",
+     "suggested_on": "2026-08-31"
+    },
+    {
+     "bounced": false,
+     "company": "Lawrence-Weber",
+     "contact_id": "agency-b-0043",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-09-02",
+     "name": "Katrina Morales",
+     "suggested_on": "2026-09-01"
+    },
+    {
+     "bounced": false,
+     "company": "Hartman-Allen",
+     "contact_id": "agency-b-0044",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-09-01",
+     "name": "David Dixon",
+     "suggested_on": "2026-09-01"
+    },
+    {
+     "bounced": false,
+     "company": "Yoder Ltd",
+     "contact_id": "agency-b-0045",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-20",
+     "initial_sent": "2026-09-06",
+     "name": "David Williams",
+     "suggested_on": "2026-09-02"
+    },
+    {
+     "bounced": false,
+     "company": "Smith Ltd",
+     "contact_id": "agency-b-0046",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-22",
+     "initial_sent": "2026-09-08",
+     "name": "William Williamson",
+     "suggested_on": "2026-09-02"
+    },
+    {
+     "bounced": false,
+     "company": "Craig-Armstrong",
+     "contact_id": "agency-b-0047",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-20",
+     "initial_sent": "2026-09-06",
+     "name": "Tamara Jones",
+     "suggested_on": "2026-09-03"
+    },
+    {
+     "bounced": false,
+     "company": "Lynn Inc",
+     "contact_id": "agency-b-0048",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-17",
+     "initial_sent": "2026-09-03",
+     "name": "Crystal Hahn",
+     "suggested_on": "2026-09-03"
+    },
+    {
+     "bounced": false,
+     "company": "Wall-Stone",
+     "contact_id": "agency-b-0049",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-18",
+     "fu2_sent": "2026-10-02",
+     "initial_sent": "2026-09-04",
+     "name": "Eric Smith",
+     "suggested_on": "2026-09-04"
+    },
+    {
+     "bounced": false,
+     "company": "Barrett-Beard",
+     "contact_id": "agency-b-0050",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-09-05",
+     "name": "Mario Galloway",
+     "suggested_on": "2026-09-04"
+    },
+    {
+     "bounced": false,
+     "company": "Arnold-Price",
+     "contact_id": "agency-b-0051",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-22",
+     "fu2_sent": "2026-10-06",
+     "initial_sent": "2026-09-08",
+     "name": "Peter Martin",
+     "suggested_on": "2026-09-07"
+    },
+    {
+     "after_action": false,
+     "company": "Cole, Hobbs and Benson",
+     "contact_id": "agency-b-0052",
+     "estimates": [],
+     "name": "Jason Watkins",
+     "suggested_on": "2026-09-07"
+    },
+    {
+     "bounced": true,
+     "company": "Hansen LLC",
+     "contact_id": "agency-b-0053",
+     "estimates": [],
+     "initial_sent": "2026-09-14",
+     "name": "Mark Leonard",
+     "suggested_on": "2026-09-08"
+    },
+    {
+     "bounced": false,
+     "company": "Clark, Williams and Hughes",
+     "contact_id": "agency-b-0054",
+     "estimates": [],
+     "first_reply_on": "2026-09-23",
+     "fu1_sent": "2026-09-22",
+     "initial_sent": "2026-09-08",
+     "meeting_on": "2026-09-30",
+     "name": "Karen Rocha",
+     "suggested_on": "2026-09-08"
+    },
+    {
+     "bounced": false,
+     "company": "Sanders-Mendoza",
+     "contact_id": "agency-b-0055",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-25",
+     "fu2_sent": "2026-10-09",
+     "initial_sent": "2026-09-11",
+     "name": "Benjamin Davenport",
+     "suggested_on": "2026-09-09"
+    },
+    {
+     "bounced": false,
+     "company": "Alexander, Ferguson and Young",
+     "contact_id": "agency-b-0056",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-24",
+     "initial_sent": "2026-09-10",
+     "name": "Shannon Fox",
+     "suggested_on": "2026-09-09"
+    },
+    {
+     "bounced": false,
+     "company": "Santos, Li and Stone",
+     "contact_id": "agency-b-0057",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-28",
+     "fu2_sent": "2026-10-12",
+     "initial_sent": "2026-09-14",
+     "name": "Mary Goodwin",
+     "suggested_on": "2026-09-10"
+    },
+    {
+     "bounced": false,
+     "company": "Ashley and Sons",
+     "contact_id": "agency-b-0058",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-09-16",
+     "name": "Tonya Hernandez",
+     "suggested_on": "2026-09-10"
+    },
+    {
+     "bounced": false,
+     "company": "Mitchell, Haynes and Wilson",
+     "contact_id": "agency-b-0059",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-26",
+     "fu2_sent": "2026-10-10",
+     "initial_sent": "2026-09-12",
+     "name": "Ashley Drake",
+     "suggested_on": "2026-09-11"
+    },
+    {
+     "after_action": false,
+     "company": "Lee and Sons",
+     "contact_id": "agency-b-0060",
+     "estimates": [],
+     "name": "Jennifer Meyer",
+     "suggested_on": "2026-09-11"
+    },
+    {
+     "bounced": false,
+     "company": "Molina-Fisher",
+     "contact_id": "agency-b-0061",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-30",
+     "initial_sent": "2026-09-16",
+     "name": "Andrea Camacho",
+     "suggested_on": "2026-09-14"
+    },
+    {
+     "bounced": false,
+     "company": "Mcintosh, Fernandez and Ellis",
+     "contact_id": "agency-b-0062",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-02",
+     "initial_sent": "2026-09-18",
+     "name": "Albert Jones",
+     "suggested_on": "2026-09-14"
+    },
+    {
+     "bounced": false,
+     "company": "Lopez, Reed and Brennan",
+     "contact_id": "agency-b-0063",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-05",
+     "initial_sent": "2026-09-21",
+     "name": "Robert Richardson",
+     "suggested_on": "2026-09-15"
+    },
+    {
+     "bounced": false,
+     "company": "Patterson Ltd",
+     "contact_id": "agency-b-0064",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-09-15",
+     "name": "Mark Stephens",
+     "suggested_on": "2026-09-15"
+    },
+    {
+     "bounced": false,
+     "company": "Thomas Group",
+     "contact_id": "agency-b-0065",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-09-21",
+     "name": "Daniel Townsend",
+     "suggested_on": "2026-09-16"
+    },
+    {
+     "after_action": true,
+     "company": "Scott-Richardson",
+     "contact_id": "agency-b-0066",
+     "estimates": [],
+     "name": "Amy Torres",
+     "suggested_on": "2026-09-16"
+    },
+    {
+     "bounced": false,
+     "company": "Turner-Nguyen",
+     "contact_id": "agency-b-0067",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-09-21",
+     "name": "Christopher Bishop",
+     "suggested_on": "2026-09-17"
+    },
+    {
+     "after_action": true,
+     "company": "Morrison PLC",
+     "contact_id": "agency-b-0068",
+     "estimates": [],
+     "name": "Thomas Thompson",
+     "suggested_on": "2026-09-17"
+    },
+    {
+     "bounced": false,
+     "company": "Pope, Harris and Welch",
+     "contact_id": "agency-b-0069",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-04",
+     "initial_sent": "2026-09-20",
+     "name": "Travis Trevino",
+     "suggested_on": "2026-09-18"
+    },
+    {
+     "bounced": false,
+     "company": "Heath, Kelley and Oconnor",
+     "contact_id": "agency-b-0070",
+     "estimates": [],
+     "first_reply_on": "2026-09-24",
+     "initial_sent": "2026-09-18",
+     "name": "Andrew Burns",
+     "suggested_on": "2026-09-18"
+    },
+    {
+     "bounced": false,
+     "company": "Smith-French",
+     "contact_id": "agency-b-0071",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-05",
+     "initial_sent": "2026-09-21",
+     "name": "Jonathan Wiley",
+     "suggested_on": "2026-09-21"
+    },
+    {
+     "bounced": false,
+     "company": "Dean, Marshall and Reeves",
+     "contact_id": "agency-b-0072",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-08",
+     "initial_sent": "2026-09-24",
+     "name": "Stephanie Mckee",
+     "suggested_on": "2026-09-21"
+    },
+    {
+     "after_action": false,
+     "company": "Owen Group",
+     "contact_id": "agency-b-0073",
+     "estimates": [],
+     "name": "Kimberly Robertson",
+     "suggested_on": "2026-09-22"
+    },
+    {
+     "after_action": false,
+     "company": "Brown-Jones",
+     "contact_id": "agency-b-0074",
+     "estimates": [],
+     "name": "Amber Logan",
+     "suggested_on": "2026-09-22"
+    },
+    {
+     "bounced": false,
+     "company": "Osborne, Hopkins and Davis",
+     "contact_id": "agency-b-0075",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-08",
+     "initial_sent": "2026-09-24",
+     "name": "Jill Rodgers",
+     "suggested_on": "2026-09-23"
+    },
+    {
+     "after_action": false,
+     "company": "Sanders, Thompson and Norris",
+     "contact_id": "agency-b-0076",
+     "estimates": [],
+     "name": "Amy Miller",
+     "suggested_on": "2026-09-23"
+    },
+    {
+     "bounced": false,
+     "company": "Petersen-Garcia",
+     "contact_id": "agency-b-0077",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-12",
+     "fu2_sent": "2026-10-26",
+     "initial_sent": "2026-09-28",
+     "name": "Jonathan Burch",
+     "suggested_on": "2026-09-24"
+    },
+    {
+     "after_action": false,
+     "company": "Burke-Hardy",
+     "contact_id": "agency-b-0078",
+     "estimates": [],
+     "name": "Krystal Murray",
+     "suggested_on": "2026-09-24"
+    },
+    {
+     "bounced": false,
+     "company": "Avila Group",
+     "contact_id": "agency-b-0079",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-11",
+     "fu2_sent": "2026-10-25",
+     "initial_sent": "2026-09-27",
+     "name": "Vicki Wilson DVM",
+     "suggested_on": "2026-09-25"
+    },
+    {
+     "bounced": false,
+     "company": "Bailey PLC",
+     "contact_id": "agency-b-0080",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-12",
+     "fu2_sent": "2026-10-26",
+     "initial_sent": "2026-09-28",
+     "name": "Amanda Murray",
+     "suggested_on": "2026-09-25"
+    },
+    {
+     "bounced": false,
+     "company": "Mclaughlin-Payne",
+     "contact_id": "agency-b-0081",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-13",
+     "initial_sent": "2026-09-29",
+     "name": "Francisco Foster",
+     "suggested_on": "2026-09-28"
+    },
+    {
+     "bounced": false,
+     "company": "Fowler, Gonzalez and Beard",
+     "contact_id": "agency-b-0082",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-10-02",
+     "name": "David Higgins",
+     "suggested_on": "2026-09-28"
+    },
+    {
+     "bounced": false,
+     "company": "Day Inc",
+     "contact_id": "agency-b-0083",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-10-04",
+     "name": "Brandon Oconnor",
+     "suggested_on": "2026-09-29"
+    },
+    {
+     "bounced": false,
+     "company": "Moore PLC",
+     "contact_id": "agency-b-0084",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-13",
+     "fu2_sent": "2026-10-27",
+     "initial_sent": "2026-09-29",
+     "name": "Jennifer Haney",
+     "suggested_on": "2026-09-29"
+    },
+    {
+     "after_action": false,
+     "company": "Alexander, Brown and Chavez",
+     "contact_id": "agency-b-0085",
+     "estimates": [],
+     "name": "Joshua Ewing",
+     "suggested_on": "2026-09-30"
+    },
+    {
+     "bounced": false,
+     "company": "Sanders-Wright",
+     "contact_id": "agency-b-0086",
+     "estimates": [],
+     "first_reply_on": "2026-10-21",
+     "fu1_sent": "2026-10-20",
+     "initial_sent": "2026-10-06",
+     "name": "Victoria Mitchell",
+     "suggested_on": "2026-09-30"
+    },
+    {
+     "bounced": true,
+     "company": "Castillo-Watkins",
+     "contact_id": "agency-b-0087",
+     "estimates": [],
+     "initial_sent": "2026-10-07",
+     "name": "Margaret Moyer",
+     "suggested_on": "2026-10-01"
+    },
+    {
+     "bounced": false,
+     "company": "Munoz Group",
+     "contact_id": "agency-b-0088",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-10-02",
+     "name": "Justin Bauer",
+     "suggested_on": "2026-10-01"
+    },
+    {
+     "after_action": false,
+     "company": "White-Stevenson",
+     "contact_id": "agency-b-0089",
+     "estimates": [],
+     "name": "Angela Wolfe",
+     "suggested_on": "2026-10-02"
+    },
+    {
+     "bounced": false,
+     "company": "Johnson, Poole and Harris",
+     "contact_id": "agency-b-0090",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-10-08",
+     "name": "Robert Rodriguez MD",
+     "suggested_on": "2026-10-02"
+    },
+    {
+     "after_action": false,
+     "company": "Gomez-Terry",
+     "contact_id": "agency-b-0091",
+     "estimates": [],
+     "name": "Thomas Gardner",
+     "suggested_on": "2026-10-05"
+    },
+    {
+     "bounced": false,
+     "company": "Moody, Cervantes and Davis",
+     "contact_id": "agency-b-0092",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-10-08",
+     "name": "Desiree Washington",
+     "suggested_on": "2026-10-05"
+    },
+    {
+     "bounced": false,
+     "company": "Wilcox and Sons",
+     "contact_id": "agency-b-0093",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-10-10",
+     "name": "Latasha Sims",
+     "suggested_on": "2026-10-06"
+    },
+    {
+     "bounced": false,
+     "company": "Cunningham-Crawford",
+     "contact_id": "agency-b-0094",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-10-10",
+     "name": "Felicia Moore",
+     "suggested_on": "2026-10-06"
+    },
+    {
+     "bounced": false,
+     "company": "Vasquez Inc",
+     "contact_id": "agency-b-0095",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-23",
+     "fu2_sent": "2026-11-06",
+     "initial_sent": "2026-10-09",
+     "name": "Jill Adams",
+     "suggested_on": "2026-10-07"
+    },
+    {
+     "after_action": false,
+     "company": "Thomas, Jimenez and Compton",
+     "contact_id": "agency-b-0096",
+     "estimates": [],
+     "name": "Robert Lane DVM",
+     "suggested_on": "2026-10-07"
+    },
+    {
+     "bounced": false,
+     "company": "Jones, Evans and Lane",
+     "contact_id": "agency-b-0097",
+     "estimates": [],
+     "first_reply_on": "2026-10-29",
+     "fu1_sent": "2026-10-26",
+     "initial_sent": "2026-10-12",
+     "meeting_on": "2026-11-03",
+     "name": "John Martinez",
+     "referral_on": "2026-11-07",
+     "suggested_on": "2026-10-08"
+    },
+    {
+     "after_action": true,
+     "company": "Reynolds Inc",
+     "contact_id": "agency-b-0098",
+     "estimates": [],
+     "name": "Jennifer Hoffman",
+     "suggested_on": "2026-10-08"
+    },
+    {
+     "after_action": false,
+     "company": "Allen-Lyons",
+     "contact_id": "agency-b-0099",
+     "estimates": [],
+     "name": "Christopher Burke",
+     "suggested_on": "2026-10-09"
+    },
+    {
+     "after_action": false,
+     "company": "Lee, Riley and Williams",
+     "contact_id": "agency-b-0100",
+     "estimates": [],
+     "name": "Ross Brady",
+     "suggested_on": "2026-10-09"
+    },
+    {
+     "after_action": true,
+     "company": "Clark-Warren",
+     "contact_id": "agency-b-0101",
+     "estimates": [],
+     "name": "Stephanie Santos",
+     "suggested_on": "2026-10-12"
+    },
+    {
+     "bounced": false,
+     "company": "Drake-Guzman",
+     "contact_id": "agency-b-0102",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-10-17",
+     "name": "Barbara Caldwell",
+     "suggested_on": "2026-10-12"
+    },
+    {
+     "after_action": true,
+     "company": "Brown and Sons",
+     "contact_id": "agency-b-0103",
+     "estimates": [],
+     "name": "Jacob King",
+     "suggested_on": "2026-10-13"
+    },
+    {
+     "bounced": false,
+     "company": "Rose, Robles and Henderson",
+     "contact_id": "agency-b-0104",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-10-18",
+     "name": "Austin Patterson",
+     "suggested_on": "2026-10-13"
+    },
+    {
+     "bounced": false,
+     "company": "Gross PLC",
+     "contact_id": "agency-b-0105",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-28",
+     "fu2_sent": "2026-11-11",
+     "initial_sent": "2026-10-14",
+     "name": "Mary Hernandez DDS",
+     "suggested_on": "2026-10-14"
+    },
+    {
+     "after_action": false,
+     "company": "Rice-Lewis",
+     "contact_id": "agency-b-0106",
+     "estimates": [],
+     "name": "Holly Chavez",
+     "suggested_on": "2026-10-14"
+    },
+    {
+     "bounced": false,
+     "company": "Jimenez and Sons",
+     "contact_id": "agency-b-0107",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-10-16",
+     "name": "Terry Smith",
+     "suggested_on": "2026-10-15"
+    },
+    {
+     "after_action": false,
+     "company": "Andersen-Griffin",
+     "contact_id": "agency-b-0108",
+     "estimates": [],
+     "name": "Elizabeth Fields",
+     "suggested_on": "2026-10-15"
+    },
+    {
+     "after_action": false,
+     "company": "Brown, Rivera and Rodriguez",
+     "contact_id": "agency-b-0109",
+     "estimates": [],
+     "name": "Kristina Davis",
+     "suggested_on": "2026-10-16"
+    },
+    {
+     "bounced": false,
+     "company": "Gray-Adams",
+     "contact_id": "agency-b-0110",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-02",
+     "initial_sent": "2026-10-19",
+     "name": "Lisa Baker",
+     "suggested_on": "2026-10-16"
+    },
+    {
+     "bounced": false,
+     "company": "Knapp LLC",
+     "contact_id": "agency-b-0111",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-10-22",
+     "name": "Ronald Barker",
+     "suggested_on": "2026-10-19"
+    },
+    {
+     "after_action": false,
+     "company": "Johnson-Parks",
+     "contact_id": "agency-b-0112",
+     "estimates": [],
+     "name": "John Callahan",
+     "suggested_on": "2026-10-19"
+    },
+    {
+     "bounced": false,
+     "company": "James, Griffin and Clark",
+     "contact_id": "agency-b-0113",
+     "estimates": [],
+     "first_reply_on": "2026-11-10",
+     "fu1_sent": "2026-11-07",
+     "initial_sent": "2026-10-24",
+     "name": "Brian Barajas",
+     "suggested_on": "2026-10-20"
+    },
+    {
+     "after_action": false,
+     "company": "Edwards Ltd",
+     "contact_id": "agency-b-0114",
+     "estimates": [],
+     "name": "Susan Turner",
+     "suggested_on": "2026-10-20"
+    },
+    {
+     "bounced": false,
+     "company": "Harris LLC",
+     "contact_id": "agency-b-0115",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-10-26",
+     "name": "Natalie Wood",
+     "suggested_on": "2026-10-21"
+    },
+    {
+     "bounced": false,
+     "company": "Huber-Guerrero",
+     "contact_id": "agency-b-0116",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-10",
+     "initial_sent": "2026-10-27",
+     "name": "Jessica Castillo DVM",
+     "suggested_on": "2026-10-21"
+    },
+    {
+     "bounced": false,
+     "company": "Saunders-Lopez",
+     "contact_id": "agency-b-0117",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-05",
+     "initial_sent": "2026-10-22",
+     "name": "Jerome Horn",
+     "suggested_on": "2026-10-22"
+    },
+    {
+     "after_action": false,
+     "company": "Daniels-Johnson",
+     "contact_id": "agency-b-0118",
+     "estimates": [],
+     "name": "Robert Davis",
+     "suggested_on": "2026-10-22"
+    },
+    {
+     "bounced": false,
+     "company": "Chapman-Reynolds",
+     "contact_id": "agency-b-0119",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-10",
+     "initial_sent": "2026-10-27",
+     "name": "Jason Bishop",
+     "suggested_on": "2026-10-23"
+    },
+    {
+     "after_action": true,
+     "company": "Tucker PLC",
+     "contact_id": "agency-b-0120",
+     "estimates": [],
+     "name": "Alvin Navarro",
+     "suggested_on": "2026-10-23"
+    },
+    {
+     "after_action": false,
+     "company": "Stephens-Stanley",
+     "contact_id": "agency-b-0121",
+     "estimates": [],
+     "name": "Heidi Henderson",
+     "suggested_on": "2026-10-26"
+    },
+    {
+     "bounced": true,
+     "company": "Bond, Gross and Price",
+     "contact_id": "agency-b-0122",
+     "estimates": [],
+     "initial_sent": "2026-10-28",
+     "name": "Richard Orozco",
+     "suggested_on": "2026-10-26"
+    },
+    {
+     "bounced": false,
+     "company": "Myers, Clark and Armstrong",
+     "contact_id": "agency-b-0123",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-10-27",
+     "name": "Tammy Orozco",
+     "suggested_on": "2026-10-27"
+    },
+    {
+     "bounced": false,
+     "company": "Burch, Young and Wilson",
+     "contact_id": "agency-b-0124",
+     "estimates": [],
+     "first_reply_on": "2026-11-02",
+     "initial_sent": "2026-10-31",
+     "name": "Pamela Hernandez",
+     "suggested_on": "2026-10-27"
+    },
+    {
+     "bounced": false,
+     "company": "Bennett, Hill and Rhodes",
+     "contact_id": "agency-b-0125",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-16",
+     "initial_sent": "2026-11-02",
+     "name": "Joseph Wright",
+     "suggested_on": "2026-10-28"
+    },
+    {
+     "bounced": false,
+     "company": "Perez-Butler",
+     "contact_id": "agency-b-0126",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-16",
+     "initial_sent": "2026-11-02",
+     "name": "Jeremy Sandoval",
+     "suggested_on": "2026-10-28"
+    },
+    {
+     "bounced": false,
+     "company": "Cochran-Drake",
+     "contact_id": "agency-b-0127",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-04",
+     "name": "Donna Edwards",
+     "suggested_on": "2026-10-29"
+    },
+    {
+     "bounced": false,
+     "company": "Hahn, Scott and Johnson",
+     "contact_id": "agency-b-0128",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-10-29",
+     "name": "James Rosario",
+     "suggested_on": "2026-10-29"
+    },
+    {
+     "after_action": false,
+     "company": "Castaneda Ltd",
+     "contact_id": "agency-b-0129",
+     "estimates": [],
+     "name": "Carla Joseph",
+     "suggested_on": "2026-10-30"
+    },
+    {
+     "bounced": false,
+     "company": "Peterson-Boyer",
+     "contact_id": "agency-b-0130",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-17",
+     "initial_sent": "2026-11-03",
+     "name": "William Collins",
+     "suggested_on": "2026-10-30"
+    },
+    {
+     "bounced": false,
+     "company": "Larson Inc",
+     "contact_id": "agency-b-0131",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-17",
+     "initial_sent": "2026-11-03",
+     "name": "Angela Thompson",
+     "suggested_on": "2026-11-02"
+    },
+    {
+     "bounced": false,
+     "company": "Taylor, Hopkins and Jackson",
+     "contact_id": "agency-b-0132",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-17",
+     "initial_sent": "2026-11-03",
+     "name": "Catherine Fields",
+     "suggested_on": "2026-11-02"
+    },
+    {
+     "bounced": false,
+     "company": "Kemp-Orr",
+     "contact_id": "agency-b-0133",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-17",
+     "initial_sent": "2026-11-03",
+     "name": "Alexander Vargas",
+     "suggested_on": "2026-11-03"
+    },
+    {
+     "bounced": false,
+     "company": "Nichols PLC",
+     "contact_id": "agency-b-0134",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-20",
+     "initial_sent": "2026-11-06",
+     "name": "Brandon Taylor",
+     "suggested_on": "2026-11-03"
+    },
+    {
+     "bounced": false,
+     "company": "Landry and Sons",
+     "contact_id": "agency-b-0135",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-09",
+     "name": "Destiny Mills",
+     "suggested_on": "2026-11-04"
+    },
+    {
+     "after_action": false,
+     "company": "Williams Group",
+     "contact_id": "agency-b-0136",
+     "estimates": [],
+     "name": "Erica Perry",
+     "suggested_on": "2026-11-04"
+    },
+    {
+     "bounced": false,
+     "company": "Smith-Miller",
+     "contact_id": "agency-b-0137",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-05",
+     "name": "Laura Archer",
+     "suggested_on": "2026-11-05"
+    },
+    {
+     "bounced": false,
+     "company": "Mccoy LLC",
+     "contact_id": "agency-b-0138",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-09",
+     "name": "Crystal Cross",
+     "suggested_on": "2026-11-05"
+    },
+    {
+     "after_action": false,
+     "company": "Boyd-Haas",
+     "contact_id": "agency-b-0139",
+     "estimates": [],
+     "name": "Richard Walker",
+     "suggested_on": "2026-11-06"
+    },
+    {
+     "after_action": false,
+     "company": "Whitehead-Lowe",
+     "contact_id": "agency-b-0140",
+     "estimates": [],
+     "name": "Alicia Anderson",
+     "suggested_on": "2026-11-06"
+    },
+    {
+     "bounced": false,
+     "company": "Maldonado Group",
+     "contact_id": "agency-b-0141",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-09",
+     "name": "Tammie Ferguson",
+     "suggested_on": "2026-11-09"
+    },
+    {
+     "after_action": false,
+     "company": "Rodriguez-Chung",
+     "contact_id": "agency-b-0142",
+     "estimates": [],
+     "name": "Mark Wells",
+     "suggested_on": "2026-11-09"
+    },
+    {
+     "bounced": true,
+     "company": "Morales, Bowers and Padilla",
+     "contact_id": "agency-b-0143",
+     "estimates": [],
+     "initial_sent": "2026-11-11",
+     "name": "Felicia Jenkins",
+     "suggested_on": "2026-11-10"
+    },
+    {
+     "after_action": false,
+     "company": "Fischer Ltd",
+     "contact_id": "agency-b-0144",
+     "estimates": [],
+     "name": "Lisa Hampton",
+     "suggested_on": "2026-11-10"
+    },
+    {
+     "after_action": false,
+     "company": "Burton, Cole and Cox",
+     "contact_id": "agency-b-0145",
+     "estimates": [],
+     "name": "Melinda Paul",
+     "suggested_on": "2026-11-11"
+    },
+    {
+     "bounced": false,
+     "company": "Smith, Greene and Ellis",
+     "contact_id": "agency-b-0146",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-16",
+     "name": "Michael Paul",
+     "suggested_on": "2026-11-11"
+    },
+    {
+     "bounced": false,
+     "company": "Campbell-Rubio",
+     "contact_id": "agency-b-0147",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-12",
+     "name": "Debbie Wong",
+     "suggested_on": "2026-11-12"
+    },
+    {
+     "bounced": true,
+     "company": "Marquez and Sons",
+     "contact_id": "agency-b-0148",
+     "estimates": [],
+     "initial_sent": "2026-11-16",
+     "name": "Erin Herman",
+     "suggested_on": "2026-11-12"
+    },
+    {
+     "bounced": false,
+     "company": "King, Blankenship and Mccoy",
+     "contact_id": "agency-b-0149",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-19",
+     "name": "Sabrina Lloyd",
+     "suggested_on": "2026-11-13"
+    },
+    {
+     "after_action": false,
+     "company": "Lowe and Sons",
+     "contact_id": "agency-b-0150",
+     "estimates": [],
+     "name": "Kevin Garcia",
+     "suggested_on": "2026-11-13"
+    },
+    {
+     "after_action": false,
+     "company": "Kelley LLC",
+     "contact_id": "agency-b-0151",
+     "estimates": [],
+     "name": "Lori Ryan",
+     "suggested_on": "2026-11-16"
+    },
+    {
+     "bounced": false,
+     "company": "Mcgee Inc",
+     "contact_id": "agency-b-0152",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-18",
+     "name": "David Jacobson",
+     "suggested_on": "2026-11-16"
+    },
+    {
+     "company": "Stewart-King",
+     "contact_id": "agency-b-0153",
+     "estimates": [],
+     "initial_sent": null,
+     "name": "Eric Davis",
+     "suggested_on": "2026-11-17"
+    },
+    {
+     "company": "Simmons, Contreras and Murphy",
+     "contact_id": "agency-b-0154",
+     "estimates": [],
+     "initial_sent": null,
+     "name": "Alicia Gardner",
+     "suggested_on": "2026-11-17"
+    },
+    {
+     "company": "Ross LLC",
+     "contact_id": "agency-b-0155",
+     "estimates": [],
+     "initial_sent": null,
+     "name": "Marc Martinez",
+     "suggested_on": "2026-11-18"
+    },
+    {
+     "bounced": false,
+     "company": "Young-Morrow",
+     "contact_id": "agency-b-0156",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-20",
+     "name": "Justin Harrell",
+     "suggested_on": "2026-11-18"
+    },
+    {
+     "company": "Warren, Cobb and Johnson",
+     "contact_id": "agency-b-0157",
+     "estimates": [],
+     "initial_sent": null,
+     "name": "Frank Byrd",
+     "suggested_on": "2026-11-19"
+    },
+    {
+     "after_action": false,
+     "company": "Brooks Group",
+     "contact_id": "agency-b-0158",
+     "estimates": [],
+     "name": "Shawn Newman",
+     "suggested_on": "2026-11-19"
+    },
+    {
+     "after_action": false,
+     "company": "Rose, Hill and Stewart",
+     "contact_id": "agency-b-0159",
+     "estimates": [],
+     "name": "Andrew Price",
+     "suggested_on": "2026-11-20"
+    },
+    {
+     "company": "Carter, Wagner and Anthony",
+     "contact_id": "agency-b-0160",
+     "estimates": [],
+     "initial_sent": null,
+     "name": "Ashley Small",
+     "suggested_on": "2026-11-20"
+    }
+   ],
+   "name": "Acme Creative Studio (fictional)",
+   "sessions": [
+    {
+     "added_pct": 21.1,
+     "kept_pct": 63.4,
+     "seconds": 138,
+     "sent_on": "2026-08-05"
+    },
+    {
+     "added_pct": 14.2,
+     "kept_pct": 89.5,
+     "seconds": 186,
+     "sent_on": "2026-08-07"
+    },
+    {
+     "added_pct": 24.0,
+     "kept_pct": 93.5,
+     "seconds": 134,
+     "sent_on": "2026-08-10"
+    },
+    {
+     "added_pct": 21.6,
+     "kept_pct": 81.1,
+     "seconds": 160,
+     "sent_on": "2026-08-07"
+    },
+    {
+     "added_pct": 23.1,
+     "kept_pct": 83.0,
+     "seconds": 223,
+     "sent_on": "2026-08-08"
+    },
+    {
+     "added_pct": 25.6,
+     "kept_pct": 57.6,
+     "seconds": null,
+     "sent_on": "2026-08-10"
+    },
+    {
+     "added_pct": 17.1,
+     "kept_pct": 79.5,
+     "seconds": 292,
+     "sent_on": "2026-08-13"
+    },
+    {
+     "added_pct": 17.9,
+     "kept_pct": 82.1,
+     "seconds": 154,
+     "sent_on": "2026-08-10"
+    },
+    {
+     "added_pct": 16.2,
+     "kept_pct": 65.7,
+     "seconds": 240,
+     "sent_on": "2026-08-14"
+    },
+    {
+     "added_pct": 22.6,
+     "kept_pct": 77.2,
+     "seconds": 502,
+     "sent_on": "2026-08-15"
+    },
+    {
+     "added_pct": 11.5,
+     "kept_pct": 77.3,
+     "seconds": 234,
+     "sent_on": "2026-08-13"
+    },
+    {
+     "added_pct": 22.8,
+     "kept_pct": 75.7,
+     "seconds": 262,
+     "sent_on": "2026-08-14"
+    },
+    {
+     "added_pct": 10.3,
+     "kept_pct": 78.1,
+     "seconds": 431,
+     "sent_on": "2026-08-18"
+    },
+    {
+     "added_pct": 18.3,
+     "kept_pct": 80.8,
+     "seconds": 369,
+     "sent_on": "2026-08-22"
+    },
+    {
+     "added_pct": 14.4,
+     "kept_pct": 84.5,
+     "seconds": 505,
+     "sent_on": "2026-08-22"
+    },
+    {
+     "added_pct": 25.2,
+     "kept_pct": 84.3,
+     "seconds": 204,
+     "sent_on": "2026-08-20"
+    },
+    {
+     "added_pct": 13.4,
+     "kept_pct": 53.0,
+     "seconds": 206,
+     "sent_on": "2026-08-21"
+    },
+    {
+     "added_pct": 8.1,
+     "kept_pct": 74.0,
+     "seconds": 167,
+     "sent_on": "2026-08-24"
+    },
+    {
+     "added_pct": 13.2,
+     "kept_pct": 60.8,
+     "seconds": 141,
+     "sent_on": "2026-08-25"
+    },
+    {
+     "added_pct": 31.0,
+     "kept_pct": 64.8,
+     "seconds": 214,
+     "sent_on": "2026-08-29"
+    },
+    {
+     "added_pct": 19.3,
+     "kept_pct": 66.4,
+     "seconds": 198,
+     "sent_on": "2026-08-26"
+    },
+    {
+     "added_pct": 11.1,
+     "kept_pct": 79.8,
+     "seconds": null,
+     "sent_on": "2026-08-28"
+    },
+    {
+     "added_pct": 24.0,
+     "kept_pct": 77.6,
+     "seconds": 366,
+     "sent_on": "2026-09-02"
+    },
+    {
+     "added_pct": 24.5,
+     "kept_pct": 84.5,
+     "seconds": 211,
+     "sent_on": "2026-09-01"
+    },
+    {
+     "added_pct": 11.6,
+     "kept_pct": 74.2,
+     "seconds": 130,
+     "sent_on": "2026-09-03"
+    },
+    {
+     "added_pct": 25.6,
+     "kept_pct": 65.7,
+     "seconds": 272,
+     "sent_on": "2026-09-02"
+    },
+    {
+     "added_pct": 13.9,
+     "kept_pct": 87.7,
+     "seconds": 203,
+     "sent_on": "2026-09-01"
+    },
+    {
+     "added_pct": 2.4,
+     "kept_pct": 57.8,
+     "seconds": 382,
+     "sent_on": "2026-09-06"
+    },
+    {
+     "added_pct": 18.2,
+     "kept_pct": 71.3,
+     "seconds": 186,
+     "sent_on": "2026-09-08"
+    },
+    {
+     "added_pct": 14.4,
+     "kept_pct": 72.1,
+     "seconds": 195,
+     "sent_on": "2026-09-06"
+    },
+    {
+     "added_pct": 21.3,
+     "kept_pct": 67.1,
+     "seconds": 260,
+     "sent_on": "2026-09-03"
+    },
+    {
+     "added_pct": 25.9,
+     "kept_pct": 84.2,
+     "seconds": 528,
+     "sent_on": "2026-09-04"
+    },
+    {
+     "added_pct": 22.3,
+     "kept_pct": 59.7,
+     "seconds": 210,
+     "sent_on": "2026-09-05"
+    },
+    {
+     "added_pct": 17.8,
+     "kept_pct": 89.8,
+     "seconds": 175,
+     "sent_on": "2026-09-08"
+    },
+    {
+     "added_pct": 11.5,
+     "kept_pct": 71.1,
+     "seconds": 253,
+     "sent_on": "2026-09-14"
+    },
+    {
+     "added_pct": 27.4,
+     "kept_pct": 75.7,
+     "seconds": 230,
+     "sent_on": "2026-09-08"
+    },
+    {
+     "added_pct": 23.0,
+     "kept_pct": 61.8,
+     "seconds": 114,
+     "sent_on": "2026-09-11"
+    },
+    {
+     "added_pct": 17.1,
+     "kept_pct": 57.5,
+     "seconds": 250,
+     "sent_on": "2026-09-10"
+    },
+    {
+     "added_pct": 14.6,
+     "kept_pct": 72.4,
+     "seconds": 286,
+     "sent_on": "2026-09-14"
+    },
+    {
+     "added_pct": 23.1,
+     "kept_pct": 69.1,
+     "seconds": 133,
+     "sent_on": "2026-09-16"
+    },
+    {
+     "added_pct": 3.3,
+     "kept_pct": 88.9,
+     "seconds": 164,
+     "sent_on": "2026-09-12"
+    },
+    {
+     "added_pct": 2.0,
+     "kept_pct": 64.5,
+     "seconds": 279,
+     "sent_on": "2026-09-16"
+    },
+    {
+     "added_pct": 18.0,
+     "kept_pct": 77.1,
+     "seconds": 217,
+     "sent_on": "2026-09-18"
+    },
+    {
+     "added_pct": 20.1,
+     "kept_pct": 71.3,
+     "seconds": 188,
+     "sent_on": "2026-09-21"
+    },
+    {
+     "added_pct": 5.4,
+     "kept_pct": 79.8,
+     "seconds": 133,
+     "sent_on": "2026-09-15"
+    },
+    {
+     "added_pct": 18.5,
+     "kept_pct": 70.7,
+     "seconds": 270,
+     "sent_on": "2026-09-21"
+    },
+    {
+     "added_pct": 25.8,
+     "kept_pct": 73.2,
+     "seconds": 113,
+     "sent_on": "2026-09-21"
+    },
+    {
+     "added_pct": 24.9,
+     "kept_pct": 81.2,
+     "seconds": 160,
+     "sent_on": "2026-09-20"
+    },
+    {
+     "added_pct": 19.8,
+     "kept_pct": 82.5,
+     "seconds": 227,
+     "sent_on": "2026-09-18"
+    },
+    {
+     "added_pct": 12.6,
+     "kept_pct": 69.7,
+     "seconds": null,
+     "sent_on": "2026-09-21"
+    },
+    {
+     "added_pct": 18.3,
+     "kept_pct": 75.6,
+     "seconds": 240,
+     "sent_on": "2026-09-24"
+    },
+    {
+     "added_pct": 17.9,
+     "kept_pct": 69.0,
+     "seconds": 172,
+     "sent_on": "2026-09-24"
+    },
+    {
+     "added_pct": 22.3,
+     "kept_pct": 84.6,
+     "seconds": 476,
+     "sent_on": "2026-09-28"
+    },
+    {
+     "added_pct": 20.3,
+     "kept_pct": 80.4,
+     "seconds": 534,
+     "sent_on": "2026-09-27"
+    },
+    {
+     "added_pct": 27.3,
+     "kept_pct": 75.3,
+     "seconds": 209,
+     "sent_on": "2026-09-28"
+    },
+    {
+     "added_pct": 22.5,
+     "kept_pct": 84.1,
+     "seconds": 128,
+     "sent_on": "2026-09-29"
+    },
+    {
+     "added_pct": 9.6,
+     "kept_pct": 67.0,
+     "seconds": 300,
+     "sent_on": "2026-10-02"
+    },
+    {
+     "added_pct": 16.3,
+     "kept_pct": 84.3,
+     "seconds": 195,
+     "sent_on": "2026-10-04"
+    },
+    {
+     "added_pct": 14.1,
+     "kept_pct": 81.3,
+     "seconds": 190,
+     "sent_on": "2026-09-29"
+    },
+    {
+     "added_pct": 23.0,
+     "kept_pct": 82.0,
+     "seconds": null,
+     "sent_on": "2026-10-06"
+    },
+    {
+     "added_pct": 21.1,
+     "kept_pct": 87.3,
+     "seconds": 268,
+     "sent_on": "2026-10-07"
+    },
+    {
+     "added_pct": 25.5,
+     "kept_pct": 78.9,
+     "seconds": 182,
+     "sent_on": "2026-10-02"
+    },
+    {
+     "added_pct": 25.3,
+     "kept_pct": 72.5,
+     "seconds": 325,
+     "sent_on": "2026-10-08"
+    },
+    {
+     "added_pct": 18.0,
+     "kept_pct": 76.1,
+     "seconds": 192,
+     "sent_on": "2026-10-08"
+    },
+    {
+     "added_pct": 27.3,
+     "kept_pct": 72.7,
+     "seconds": 148,
+     "sent_on": "2026-10-10"
+    },
+    {
+     "added_pct": 21.2,
+     "kept_pct": 64.0,
+     "seconds": 220,
+     "sent_on": "2026-10-10"
+    },
+    {
+     "added_pct": 14.3,
+     "kept_pct": 73.3,
+     "seconds": 176,
+     "sent_on": "2026-10-09"
+    },
+    {
+     "added_pct": 3.4,
+     "kept_pct": 84.8,
+     "seconds": null,
+     "sent_on": "2026-10-12"
+    },
+    {
+     "added_pct": 0.0,
+     "kept_pct": 65.3,
+     "seconds": 171,
+     "sent_on": "2026-10-17"
+    },
+    {
+     "added_pct": 22.7,
+     "kept_pct": 78.0,
+     "seconds": 156,
+     "sent_on": "2026-10-18"
+    },
+    {
+     "added_pct": 16.0,
+     "kept_pct": 81.0,
+     "seconds": 170,
+     "sent_on": "2026-10-14"
+    },
+    {
+     "added_pct": 16.8,
+     "kept_pct": 86.6,
+     "seconds": 242,
+     "sent_on": "2026-10-16"
+    },
+    {
+     "added_pct": 22.4,
+     "kept_pct": 88.5,
+     "seconds": 302,
+     "sent_on": "2026-10-19"
+    },
+    {
+     "added_pct": 29.1,
+     "kept_pct": 71.4,
+     "seconds": 203,
+     "sent_on": "2026-10-22"
+    },
+    {
+     "added_pct": 17.9,
+     "kept_pct": 78.2,
+     "seconds": 71,
+     "sent_on": "2026-10-24"
+    },
+    {
+     "added_pct": 16.5,
+     "kept_pct": 81.9,
+     "seconds": 199,
+     "sent_on": "2026-10-26"
+    },
+    {
+     "added_pct": 13.0,
+     "kept_pct": 83.8,
+     "seconds": null,
+     "sent_on": "2026-10-27"
+    },
+    {
+     "added_pct": 25.9,
+     "kept_pct": 100.0,
+     "seconds": 224,
+     "sent_on": "2026-10-22"
+    },
+    {
+     "added_pct": 22.6,
+     "kept_pct": 78.7,
+     "seconds": 191,
+     "sent_on": "2026-10-27"
+    },
+    {
+     "added_pct": 15.4,
+     "kept_pct": 83.8,
+     "seconds": 237,
+     "sent_on": "2026-10-28"
+    },
+    {
+     "added_pct": 25.5,
+     "kept_pct": 77.0,
+     "seconds": 123,
+     "sent_on": "2026-10-27"
+    },
+    {
+     "added_pct": 18.9,
+     "kept_pct": 73.9,
+     "seconds": null,
+     "sent_on": "2026-10-31"
+    },
+    {
+     "added_pct": 30.0,
+     "kept_pct": 86.6,
+     "seconds": 89,
+     "sent_on": "2026-11-02"
+    },
+    {
+     "added_pct": 26.8,
+     "kept_pct": 74.6,
+     "seconds": null,
+     "sent_on": "2026-11-02"
+    },
+    {
+     "added_pct": 17.8,
+     "kept_pct": 79.4,
+     "seconds": 114,
+     "sent_on": "2026-11-04"
+    },
+    {
+     "added_pct": 18.7,
+     "kept_pct": 69.2,
+     "seconds": null,
+     "sent_on": "2026-10-29"
+    },
+    {
+     "added_pct": 14.1,
+     "kept_pct": 90.0,
+     "seconds": 202,
+     "sent_on": "2026-11-03"
+    },
+    {
+     "added_pct": 20.0,
+     "kept_pct": 62.0,
+     "seconds": 153,
+     "sent_on": "2026-11-03"
+    },
+    {
+     "added_pct": 24.3,
+     "kept_pct": 83.6,
+     "seconds": 526,
+     "sent_on": "2026-11-03"
+    },
+    {
+     "added_pct": 29.6,
+     "kept_pct": 63.5,
+     "seconds": 445,
+     "sent_on": "2026-11-03"
+    },
+    {
+     "added_pct": 17.5,
+     "kept_pct": 68.7,
+     "seconds": 121,
+     "sent_on": "2026-11-06"
+    },
+    {
+     "added_pct": 18.2,
+     "kept_pct": 63.2,
+     "seconds": 227,
+     "sent_on": "2026-11-09"
+    },
+    {
+     "added_pct": 15.8,
+     "kept_pct": 95.5,
+     "seconds": 238,
+     "sent_on": "2026-11-05"
+    },
+    {
+     "added_pct": 21.1,
+     "kept_pct": 57.4,
+     "seconds": 169,
+     "sent_on": "2026-11-09"
+    },
+    {
+     "added_pct": 10.6,
+     "kept_pct": 76.8,
+     "seconds": 159,
+     "sent_on": "2026-11-09"
+    },
+    {
+     "added_pct": 26.3,
+     "kept_pct": 88.9,
+     "seconds": 139,
+     "sent_on": "2026-11-11"
+    },
+    {
+     "added_pct": 26.4,
+     "kept_pct": 89.0,
+     "seconds": 126,
+     "sent_on": "2026-11-16"
+    },
+    {
+     "added_pct": 17.0,
+     "kept_pct": 76.9,
+     "seconds": 149,
+     "sent_on": "2026-11-12"
+    },
+    {
+     "added_pct": 15.2,
+     "kept_pct": 83.5,
+     "seconds": 87,
+     "sent_on": "2026-11-16"
+    },
+    {
+     "added_pct": 22.3,
+     "kept_pct": 81.0,
+     "seconds": null,
+     "sent_on": "2026-11-19"
+    },
+    {
+     "added_pct": 19.9,
+     "kept_pct": 100.0,
+     "seconds": 266,
+     "sent_on": "2026-11-18"
+    },
+    {
+     "added_pct": 13.4,
+     "kept_pct": 97.3,
+     "seconds": 181,
+     "sent_on": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "agency_id": "agency-c",
+   "contacts": [
+    {
+     "bounced": false,
+     "company": "Green, Stanton and Williamson",
+     "contact_id": "agency-c-0001",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-08-08",
+     "name": "Mary Davenport",
+     "suggested_on": "2026-08-03"
+    },
+    {
+     "bounced": false,
+     "company": "Liu PLC",
+     "contact_id": "agency-c-0002",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-08-04",
+     "name": "David Sutton",
+     "suggested_on": "2026-08-04"
+    },
+    {
+     "after_action": false,
+     "company": "Becker, Hill and Austin",
+     "contact_id": "agency-c-0003",
+     "estimates": [],
+     "name": "Jessica Harper",
+     "suggested_on": "2026-08-05"
+    },
+    {
+     "after_action": false,
+     "company": "Robertson-Tran",
+     "contact_id": "agency-c-0004",
+     "estimates": [],
+     "name": "Randall Gonzalez",
+     "suggested_on": "2026-08-06"
+    },
+    {
+     "after_action": true,
+     "company": "Wood-Flores",
+     "contact_id": "agency-c-0005",
+     "estimates": [],
+     "name": "Nicole Gonzalez",
+     "suggested_on": "2026-08-07"
+    },
+    {
+     "bounced": false,
+     "company": "Gonzalez, Hansen and Abbott",
+     "contact_id": "agency-c-0006",
+     "estimates": [],
+     "first_reply_on": "2026-08-12",
+     "initial_sent": "2026-08-10",
+     "name": "Glenn Griffin",
+     "suggested_on": "2026-08-10"
+    },
+    {
+     "after_action": false,
+     "company": "Simpson-Jones",
+     "contact_id": "agency-c-0007",
+     "estimates": [],
+     "name": "Samuel May",
+     "suggested_on": "2026-08-11"
+    },
+    {
+     "bounced": false,
+     "company": "Mendez, Kelley and Ruiz",
+     "contact_id": "agency-c-0008",
+     "estimates": [],
+     "first_reply_on": "2026-08-28",
+     "fu1_sent": "2026-08-26",
+     "initial_sent": "2026-08-12",
+     "name": "Zachary Guerrero",
+     "suggested_on": "2026-08-12"
+    },
+    {
+     "bounced": false,
+     "company": "Leonard LLC",
+     "contact_id": "agency-c-0009",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-01",
+     "initial_sent": "2026-08-18",
+     "name": "Edwin Pacheco",
+     "suggested_on": "2026-08-13"
+    },
+    {
+     "bounced": false,
+     "company": "Porter and Sons",
+     "contact_id": "agency-c-0010",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-08-14",
+     "name": "Sharon Bell",
+     "suggested_on": "2026-08-14"
+    },
+    {
+     "bounced": false,
+     "company": "Moss, Steele and Henry",
+     "contact_id": "agency-c-0011",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-05",
+     "initial_sent": "2026-08-22",
+     "name": "John Garcia",
+     "suggested_on": "2026-08-17"
+    },
+    {
+     "after_action": false,
+     "company": "Dunn-Best",
+     "contact_id": "agency-c-0012",
+     "estimates": [],
+     "name": "Kevin Lewis",
+     "suggested_on": "2026-08-18"
+    },
+    {
+     "bounced": false,
+     "company": "Edwards, Smith and Maddox",
+     "contact_id": "agency-c-0013",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-03",
+     "fu2_sent": "2026-09-17",
+     "initial_sent": "2026-08-20",
+     "name": "Robert Gonzalez",
+     "suggested_on": "2026-08-19"
+    },
+    {
+     "bounced": false,
+     "company": "Barrera Inc",
+     "contact_id": "agency-c-0014",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-07",
+     "fu2_sent": "2026-09-21",
+     "initial_sent": "2026-08-24",
+     "name": "Kelly Black",
+     "suggested_on": "2026-08-20"
+    },
+    {
+     "after_action": true,
+     "company": "Jimenez-Perez",
+     "contact_id": "agency-c-0015",
+     "estimates": [],
+     "name": "James Hutchinson",
+     "suggested_on": "2026-08-21"
+    },
+    {
+     "bounced": false,
+     "company": "Khan Group",
+     "contact_id": "agency-c-0016",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-08-28",
+     "name": "Mark Johnson",
+     "suggested_on": "2026-08-24"
+    },
+    {
+     "bounced": false,
+     "company": "King-Pratt",
+     "contact_id": "agency-c-0017",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-08",
+     "fu2_sent": "2026-09-22",
+     "initial_sent": "2026-08-25",
+     "name": "Anthony Love",
+     "suggested_on": "2026-08-25"
+    },
+    {
+     "after_action": true,
+     "company": "Deleon, Hughes and Benjamin",
+     "contact_id": "agency-c-0018",
+     "estimates": [],
+     "name": "Paul Thomas",
+     "suggested_on": "2026-08-26"
+    },
+    {
+     "after_action": false,
+     "company": "Howell PLC",
+     "contact_id": "agency-c-0019",
+     "estimates": [],
+     "name": "Amy Livingston",
+     "suggested_on": "2026-08-27"
+    },
+    {
+     "after_action": false,
+     "company": "Pierce-Garcia",
+     "contact_id": "agency-c-0020",
+     "estimates": [],
+     "name": "Alexander Taylor",
+     "suggested_on": "2026-08-28"
+    },
+    {
+     "bounced": false,
+     "company": "Kaiser Ltd",
+     "contact_id": "agency-c-0021",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-17",
+     "fu2_sent": "2026-10-01",
+     "initial_sent": "2026-09-03",
+     "name": "Nicole Henry",
+     "suggested_on": "2026-08-31"
+    },
+    {
+     "bounced": false,
+     "company": "Taylor, White and Cervantes",
+     "contact_id": "agency-c-0022",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-21",
+     "initial_sent": "2026-09-07",
+     "name": "Christian Juarez",
+     "suggested_on": "2026-09-01"
+    },
+    {
+     "after_action": true,
+     "company": "Vargas, Blake and Owens",
+     "contact_id": "agency-c-0023",
+     "estimates": [],
+     "name": "Randy Montgomery",
+     "suggested_on": "2026-09-02"
+    },
+    {
+     "after_action": true,
+     "company": "Rivera Group",
+     "contact_id": "agency-c-0024",
+     "estimates": [],
+     "name": "Rebecca Johnson",
+     "suggested_on": "2026-09-03"
+    },
+    {
+     "after_action": false,
+     "company": "Turner, Lyons and Dixon",
+     "contact_id": "agency-c-0025",
+     "estimates": [],
+     "name": "Craig Gallegos",
+     "suggested_on": "2026-09-04"
+    },
+    {
+     "bounced": false,
+     "company": "Carpenter Inc",
+     "contact_id": "agency-c-0026",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-09-13",
+     "name": "April Matthews",
+     "suggested_on": "2026-09-07"
+    },
+    {
+     "bounced": false,
+     "company": "Scott-Graham",
+     "contact_id": "agency-c-0027",
+     "estimates": [],
+     "first_reply_on": "2026-09-11",
+     "initial_sent": "2026-09-09",
+     "name": "Gregory Lowery",
+     "suggested_on": "2026-09-08"
+    },
+    {
+     "bounced": false,
+     "company": "Conley, Nguyen and Martinez",
+     "contact_id": "agency-c-0028",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-09-23",
+     "fu2_sent": "2026-10-07",
+     "initial_sent": "2026-09-09",
+     "name": "Donald Lara",
+     "suggested_on": "2026-09-09"
+    },
+    {
+     "bounced": false,
+     "company": "Martin-Taylor",
+     "contact_id": "agency-c-0029",
+     "estimates": [],
+     "first_reply_on": "2026-09-18",
+     "initial_sent": "2026-09-12",
+     "name": "Amber Brown",
+     "suggested_on": "2026-09-10"
+    },
+    {
+     "after_action": false,
+     "company": "Francis LLC",
+     "contact_id": "agency-c-0030",
+     "estimates": [],
+     "name": "Megan Bender",
+     "suggested_on": "2026-09-11"
+    },
+    {
+     "after_action": false,
+     "company": "Miller, White and Horton",
+     "contact_id": "agency-c-0031",
+     "estimates": [],
+     "name": "Michael Odonnell",
+     "suggested_on": "2026-09-14"
+    },
+    {
+     "bounced": false,
+     "company": "Johnson, Diaz and Nunez",
+     "contact_id": "agency-c-0032",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-09-20",
+     "name": "Adam Douglas",
+     "suggested_on": "2026-09-15"
+    },
+    {
+     "bounced": true,
+     "company": "Vazquez Ltd",
+     "contact_id": "agency-c-0033",
+     "estimates": [],
+     "initial_sent": "2026-09-16",
+     "name": "Jessica Maynard",
+     "suggested_on": "2026-09-16"
+    },
+    {
+     "bounced": false,
+     "company": "Dudley-Fritz",
+     "contact_id": "agency-c-0034",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-06",
+     "fu2_sent": "2026-10-20",
+     "initial_sent": "2026-09-22",
+     "name": "Krista Sexton",
+     "suggested_on": "2026-09-17"
+    },
+    {
+     "bounced": true,
+     "company": "James-Adams",
+     "contact_id": "agency-c-0035",
+     "estimates": [],
+     "initial_sent": "2026-09-18",
+     "name": "Joseph Spears",
+     "suggested_on": "2026-09-18"
+    },
+    {
+     "bounced": false,
+     "company": "Noble, Price and Ross",
+     "contact_id": "agency-c-0036",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-06",
+     "fu2_sent": "2026-10-20",
+     "initial_sent": "2026-09-22",
+     "name": "Michael Jones",
+     "suggested_on": "2026-09-21"
+    },
+    {
+     "bounced": false,
+     "company": "Hawkins, Franklin and Leach",
+     "contact_id": "agency-c-0037",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-09-24",
+     "name": "Matthew Moyer",
+     "suggested_on": "2026-09-22"
+    },
+    {
+     "bounced": false,
+     "company": "Summers, Hill and Rose",
+     "contact_id": "agency-c-0038",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-09-23",
+     "name": "Patricia Anthony",
+     "suggested_on": "2026-09-23"
+    },
+    {
+     "bounced": false,
+     "company": "Johnson and Sons",
+     "contact_id": "agency-c-0039",
+     "estimates": [],
+     "first_reply_on": "2026-10-01",
+     "initial_sent": "2026-09-28",
+     "name": "Stephanie Sullivan",
+     "suggested_on": "2026-09-24"
+    },
+    {
+     "bounced": false,
+     "company": "Russell-Ochoa",
+     "contact_id": "agency-c-0040",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-15",
+     "fu2_sent": "2026-10-29",
+     "initial_sent": "2026-10-01",
+     "name": "Jordan Daniel",
+     "suggested_on": "2026-09-25"
+    },
+    {
+     "bounced": false,
+     "company": "Ford PLC",
+     "contact_id": "agency-c-0041",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-16",
+     "initial_sent": "2026-10-02",
+     "name": "Ricardo Miller",
+     "suggested_on": "2026-09-28"
+    },
+    {
+     "after_action": true,
+     "company": "Logan-Evans",
+     "contact_id": "agency-c-0042",
+     "estimates": [],
+     "name": "Mr. Edwin Young PhD",
+     "suggested_on": "2026-09-29"
+    },
+    {
+     "bounced": false,
+     "company": "Hicks Ltd",
+     "contact_id": "agency-c-0043",
+     "estimates": [
+      {
+       "on": "2026-11-02",
+       "value": 40000
+      }
+     ],
+     "first_reply_on": "2026-10-09",
+     "initial_sent": "2026-10-05",
+     "meeting_on": "2026-10-21",
+     "name": "Anthony Silva",
+     "proposal_on": "2026-11-02",
+     "referral_on": "2026-10-29",
+     "suggested_on": "2026-09-30"
+    },
+    {
+     "bounced": false,
+     "company": "Johnson LLC",
+     "contact_id": "agency-c-0044",
+     "estimates": [],
+     "first_reply_on": "2026-11-04",
+     "fu1_sent": "2026-10-18",
+     "fu2_sent": "2026-11-01",
+     "initial_sent": "2026-10-04",
+     "meeting_on": "2026-11-12",
+     "name": "Lisa Brown DVM",
+     "proposal_on": null,
+     "suggested_on": "2026-10-01"
+    },
+    {
+     "bounced": false,
+     "company": "Cooper-Garcia",
+     "contact_id": "agency-c-0045",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-18",
+     "fu2_sent": "2026-11-01",
+     "initial_sent": "2026-10-04",
+     "name": "Joshua Bailey",
+     "suggested_on": "2026-10-02"
+    },
+    {
+     "bounced": false,
+     "closed_on": "2026-11-16",
+     "company": "Valenzuela, Galvan and Williams",
+     "contact_id": "agency-c-0046",
+     "estimates": [
+      {
+       "on": "2026-11-08",
+       "value": 8500
+      },
+      {
+       "on": "2026-11-13",
+       "value": 7225
+      }
+     ],
+     "first_reply_on": "2026-10-22",
+     "fu1_sent": "2026-10-21",
+     "initial_sent": "2026-10-07",
+     "meeting_on": "2026-11-01",
+     "name": "Amber Yang",
+     "proposal_on": "2026-11-08",
+     "referral_on": "2026-11-15",
+     "suggested_on": "2026-10-05"
+    },
+    {
+     "bounced": false,
+     "company": "Soto, Jenkins and Woods",
+     "contact_id": "agency-c-0047",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-10-20",
+     "fu2_sent": "2026-11-03",
+     "initial_sent": "2026-10-06",
+     "name": "Latasha Garcia",
+     "suggested_on": "2026-10-06"
+    },
+    {
+     "bounced": false,
+     "company": "Levine, Sullivan and Smith",
+     "contact_id": "agency-c-0048",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-10-07",
+     "name": "Michael Kelly",
+     "suggested_on": "2026-10-07"
+    },
+    {
+     "bounced": false,
+     "company": "Dudley-Blevins",
+     "contact_id": "agency-c-0049",
+     "estimates": [
+      {
+       "on": "2026-11-06",
+       "value": 40000
+      }
+     ],
+     "first_reply_on": "2026-10-17",
+     "initial_sent": "2026-10-14",
+     "meeting_on": "2026-10-24",
+     "name": "Sara Medina",
+     "proposal_on": "2026-11-06",
+     "referral_on": "2026-11-12",
+     "suggested_on": "2026-10-08"
+    },
+    {
+     "bounced": false,
+     "company": "Cannon-Hendrix",
+     "contact_id": "agency-c-0050",
+     "estimates": [],
+     "first_reply_on": "2026-10-11",
+     "initial_sent": "2026-10-10",
+     "meeting_on": "2026-10-14",
+     "name": "Alex Elliott",
+     "suggested_on": "2026-10-09"
+    },
+    {
+     "after_action": true,
+     "company": "Schmidt-Wood",
+     "contact_id": "agency-c-0051",
+     "estimates": [],
+     "name": "Amy Warren",
+     "suggested_on": "2026-10-12"
+    },
+    {
+     "after_action": false,
+     "company": "Zuniga and Sons",
+     "contact_id": "agency-c-0052",
+     "estimates": [],
+     "name": "James Campbell",
+     "suggested_on": "2026-10-13"
+    },
+    {
+     "after_action": true,
+     "company": "Cruz-Moore",
+     "contact_id": "agency-c-0053",
+     "estimates": [],
+     "name": "Crystal Hawkins",
+     "suggested_on": "2026-10-14"
+    },
+    {
+     "after_action": false,
+     "company": "Houston LLC",
+     "contact_id": "agency-c-0054",
+     "estimates": [],
+     "name": "Tina Jones",
+     "suggested_on": "2026-10-15"
+    },
+    {
+     "bounced": false,
+     "company": "Sellers Inc",
+     "contact_id": "agency-c-0055",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-04",
+     "initial_sent": "2026-10-21",
+     "name": "Kimberly White",
+     "suggested_on": "2026-10-16"
+    },
+    {
+     "after_action": false,
+     "company": "Nunez, Kelly and Johns",
+     "contact_id": "agency-c-0056",
+     "estimates": [],
+     "name": "Kathy Freeman",
+     "suggested_on": "2026-10-19"
+    },
+    {
+     "after_action": false,
+     "company": "Bryant PLC",
+     "contact_id": "agency-c-0057",
+     "estimates": [],
+     "name": "Cory Little",
+     "suggested_on": "2026-10-20"
+    },
+    {
+     "bounced": false,
+     "company": "Mcconnell-Ayers",
+     "contact_id": "agency-c-0058",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-09",
+     "initial_sent": "2026-10-26",
+     "name": "William Walls",
+     "suggested_on": "2026-10-21"
+    },
+    {
+     "after_action": false,
+     "company": "Jones, Logan and Wilson",
+     "contact_id": "agency-c-0059",
+     "estimates": [],
+     "name": "Nathan Vazquez",
+     "suggested_on": "2026-10-22"
+    },
+    {
+     "after_action": false,
+     "company": "Guerrero, Hogan and Martinez",
+     "contact_id": "agency-c-0060",
+     "estimates": [],
+     "name": "Dawn Ellison",
+     "suggested_on": "2026-10-23"
+    },
+    {
+     "after_action": false,
+     "company": "Keller, Dixon and Stanton",
+     "contact_id": "agency-c-0061",
+     "estimates": [],
+     "name": "Claudia Perry",
+     "suggested_on": "2026-10-26"
+    },
+    {
+     "after_action": false,
+     "company": "Brady, Jones and Ware",
+     "contact_id": "agency-c-0062",
+     "estimates": [],
+     "name": "Scott Knight",
+     "suggested_on": "2026-10-27"
+    },
+    {
+     "bounced": false,
+     "company": "Mendoza, Williams and Brown",
+     "contact_id": "agency-c-0063",
+     "estimates": [],
+     "first_reply_on": "2026-11-18",
+     "fu1_sent": "2026-11-14",
+     "initial_sent": "2026-10-31",
+     "name": "Denise Miller",
+     "suggested_on": "2026-10-28"
+    },
+    {
+     "after_action": false,
+     "company": "Donaldson LLC",
+     "contact_id": "agency-c-0064",
+     "estimates": [],
+     "name": "Megan Anderson",
+     "suggested_on": "2026-10-29"
+    },
+    {
+     "bounced": false,
+     "company": "Myers Group",
+     "contact_id": "agency-c-0065",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-15",
+     "initial_sent": "2026-11-01",
+     "name": "Kyle Garcia",
+     "suggested_on": "2026-10-30"
+    },
+    {
+     "bounced": false,
+     "company": "Gomez-Rodriguez",
+     "contact_id": "agency-c-0066",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-04",
+     "name": "Randall Anderson",
+     "suggested_on": "2026-11-02"
+    },
+    {
+     "bounced": false,
+     "company": "Joseph-Randall",
+     "contact_id": "agency-c-0067",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-09",
+     "name": "Sydney Jensen",
+     "suggested_on": "2026-11-03"
+    },
+    {
+     "bounced": false,
+     "company": "Ramirez-Rush",
+     "contact_id": "agency-c-0068",
+     "estimates": [],
+     "first_reply_on": null,
+     "fu1_sent": "2026-11-20",
+     "initial_sent": "2026-11-06",
+     "name": "Zachary Robinson",
+     "suggested_on": "2026-11-04"
+    },
+    {
+     "bounced": false,
+     "company": "Carrillo, Weiss and Martinez",
+     "contact_id": "agency-c-0069",
+     "estimates": [],
+     "first_reply_on": "2026-11-15",
+     "initial_sent": "2026-11-10",
+     "name": "Shannon Ray",
+     "suggested_on": "2026-11-05"
+    },
+    {
+     "bounced": false,
+     "company": "Peterson-Kelly",
+     "contact_id": "agency-c-0070",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-09",
+     "name": "Jeffrey Cunningham",
+     "suggested_on": "2026-11-06"
+    },
+    {
+     "bounced": false,
+     "company": "Brooks Inc",
+     "contact_id": "agency-c-0071",
+     "estimates": [],
+     "first_reply_on": "2026-11-16",
+     "initial_sent": "2026-11-14",
+     "name": "Mr. Charles Gross",
+     "suggested_on": "2026-11-09"
+    },
+    {
+     "bounced": false,
+     "company": "Salazar Inc",
+     "contact_id": "agency-c-0072",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-11",
+     "name": "David Gill",
+     "suggested_on": "2026-11-10"
+    },
+    {
+     "bounced": false,
+     "company": "Phillips-Rodriguez",
+     "contact_id": "agency-c-0073",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-14",
+     "name": "Tracy Owen",
+     "suggested_on": "2026-11-11"
+    },
+    {
+     "after_action": true,
+     "company": "Valenzuela and Sons",
+     "contact_id": "agency-c-0074",
+     "estimates": [],
+     "name": "Angela Powell",
+     "suggested_on": "2026-11-12"
+    },
+    {
+     "bounced": false,
+     "company": "Hall, Johnson and Roberts",
+     "contact_id": "agency-c-0075",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-16",
+     "name": "Tyrone Thompson",
+     "suggested_on": "2026-11-13"
+    },
+    {
+     "company": "Torres PLC",
+     "contact_id": "agency-c-0076",
+     "estimates": [],
+     "initial_sent": null,
+     "name": "Angela Wallace",
+     "suggested_on": "2026-11-16"
+    },
+    {
+     "after_action": true,
+     "company": "Sweeney, White and Torres",
+     "contact_id": "agency-c-0077",
+     "estimates": [],
+     "name": "Jeremy Stevens",
+     "suggested_on": "2026-11-17"
+    },
+    {
+     "bounced": false,
+     "company": "Webb, Garner and Malone",
+     "contact_id": "agency-c-0078",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-20",
+     "name": "Melissa Hernandez",
+     "suggested_on": "2026-11-18"
+    },
+    {
+     "bounced": false,
+     "company": "Foley LLC",
+     "contact_id": "agency-c-0079",
+     "estimates": [],
+     "first_reply_on": null,
+     "initial_sent": "2026-11-19",
+     "name": "Daniel Roberts",
+     "suggested_on": "2026-11-19"
+    },
+    {
+     "company": "Munoz Ltd",
+     "contact_id": "agency-c-0080",
+     "estimates": [],
+     "initial_sent": null,
+     "name": "Sarah Vaughn",
+     "suggested_on": "2026-11-20"
+    }
+   ],
+   "name": "Harbor Lane Marketing (fictional)",
+   "sessions": [
+    {
+     "added_pct": 7.2,
+     "kept_pct": 85.9,
+     "seconds": 281,
+     "sent_on": "2026-08-08"
+    },
+    {
+     "added_pct": 21.2,
+     "kept_pct": 62.7,
+     "seconds": 161,
+     "sent_on": "2026-08-04"
+    },
+    {
+     "added_pct": 4.6,
+     "kept_pct": 89.7,
+     "seconds": 225,
+     "sent_on": "2026-08-10"
+    },
+    {
+     "added_pct": 13.6,
+     "kept_pct": 75.0,
+     "seconds": 151,
+     "sent_on": "2026-08-12"
+    },
+    {
+     "added_pct": 11.0,
+     "kept_pct": 78.8,
+     "seconds": 279,
+     "sent_on": "2026-08-18"
+    },
+    {
+     "added_pct": 33.9,
+     "kept_pct": 69.8,
+     "seconds": 209,
+     "sent_on": "2026-08-14"
+    },
+    {
+     "added_pct": 19.0,
+     "kept_pct": 82.1,
+     "seconds": 225,
+     "sent_on": "2026-08-22"
+    },
+    {
+     "added_pct": 27.9,
+     "kept_pct": 68.1,
+     "seconds": 228,
+     "sent_on": "2026-08-20"
+    },
+    {
+     "added_pct": 19.8,
+     "kept_pct": 77.5,
+     "seconds": 208,
+     "sent_on": "2026-08-24"
+    },
+    {
+     "added_pct": 22.8,
+     "kept_pct": 76.6,
+     "seconds": null,
+     "sent_on": "2026-08-28"
+    },
+    {
+     "added_pct": 19.9,
+     "kept_pct": 62.9,
+     "seconds": null,
+     "sent_on": "2026-08-25"
+    },
+    {
+     "added_pct": 14.9,
+     "kept_pct": 70.1,
+     "seconds": 344,
+     "sent_on": "2026-09-03"
+    },
+    {
+     "added_pct": 28.2,
+     "kept_pct": 58.8,
+     "seconds": 296,
+     "sent_on": "2026-09-07"
+    },
+    {
+     "added_pct": 18.7,
+     "kept_pct": 76.1,
+     "seconds": 129,
+     "sent_on": "2026-09-13"
+    },
+    {
+     "added_pct": 17.2,
+     "kept_pct": 77.6,
+     "seconds": 177,
+     "sent_on": "2026-09-09"
+    },
+    {
+     "added_pct": 13.0,
+     "kept_pct": 83.5,
+     "seconds": 285,
+     "sent_on": "2026-09-09"
+    },
+    {
+     "added_pct": 22.8,
+     "kept_pct": 80.1,
+     "seconds": 132,
+     "sent_on": "2026-09-12"
+    },
+    {
+     "added_pct": 15.9,
+     "kept_pct": 78.8,
+     "seconds": 247,
+     "sent_on": "2026-09-20"
+    },
+    {
+     "added_pct": 19.1,
+     "kept_pct": 84.6,
+     "seconds": 153,
+     "sent_on": "2026-09-16"
+    },
+    {
+     "added_pct": 15.0,
+     "kept_pct": 77.9,
+     "seconds": 509,
+     "sent_on": "2026-09-22"
+    },
+    {
+     "added_pct": 15.6,
+     "kept_pct": 75.6,
+     "seconds": 156,
+     "sent_on": "2026-09-18"
+    },
+    {
+     "added_pct": 15.9,
+     "kept_pct": 54.0,
+     "seconds": null,
+     "sent_on": "2026-09-22"
+    },
+    {
+     "added_pct": 19.6,
+     "kept_pct": 72.5,
+     "seconds": 206,
+     "sent_on": "2026-09-24"
+    },
+    {
+     "added_pct": 20.6,
+     "kept_pct": 72.6,
+     "seconds": 241,
+     "sent_on": "2026-09-23"
+    },
+    {
+     "added_pct": 6.3,
+     "kept_pct": 79.2,
+     "seconds": 348,
+     "sent_on": "2026-09-28"
+    },
+    {
+     "added_pct": 19.4,
+     "kept_pct": 82.3,
+     "seconds": 90,
+     "sent_on": "2026-10-01"
+    },
+    {
+     "added_pct": 16.0,
+     "kept_pct": 77.0,
+     "seconds": 212,
+     "sent_on": "2026-10-02"
+    },
+    {
+     "added_pct": 13.1,
+     "kept_pct": 60.8,
+     "seconds": 304,
+     "sent_on": "2026-10-05"
+    },
+    {
+     "added_pct": 15.1,
+     "kept_pct": 78.5,
+     "seconds": 113,
+     "sent_on": "2026-10-04"
+    },
+    {
+     "added_pct": 13.2,
+     "kept_pct": 70.7,
+     "seconds": 297,
+     "sent_on": "2026-10-04"
+    },
+    {
+     "added_pct": 21.6,
+     "kept_pct": 73.6,
+     "seconds": 120,
+     "sent_on": "2026-10-07"
+    },
+    {
+     "added_pct": 20.4,
+     "kept_pct": 64.3,
+     "seconds": 160,
+     "sent_on": "2026-10-06"
+    },
+    {
+     "added_pct": 23.9,
+     "kept_pct": 66.8,
+     "seconds": 302,
+     "sent_on": "2026-10-07"
+    },
+    {
+     "added_pct": 19.5,
+     "kept_pct": 67.8,
+     "seconds": 233,
+     "sent_on": "2026-10-14"
+    },
+    {
+     "added_pct": 19.0,
+     "kept_pct": 86.0,
+     "seconds": 144,
+     "sent_on": "2026-10-10"
+    },
+    {
+     "added_pct": 15.8,
+     "kept_pct": 74.4,
+     "seconds": 190,
+     "sent_on": "2026-10-21"
+    },
+    {
+     "added_pct": 14.8,
+     "kept_pct": 81.0,
+     "seconds": 191,
+     "sent_on": "2026-10-26"
+    },
+    {
+     "added_pct": 11.9,
+     "kept_pct": 85.0,
+     "seconds": 444,
+     "sent_on": "2026-10-31"
+    },
+    {
+     "added_pct": 22.4,
+     "kept_pct": 86.3,
+     "seconds": 102,
+     "sent_on": "2026-11-01"
+    },
+    {
+     "added_pct": 9.0,
+     "kept_pct": 64.6,
+     "seconds": 78,
+     "sent_on": "2026-11-04"
+    },
+    {
+     "added_pct": 16.9,
+     "kept_pct": 73.7,
+     "seconds": 158,
+     "sent_on": "2026-11-09"
+    },
+    {
+     "added_pct": 17.6,
+     "kept_pct": 74.3,
+     "seconds": 125,
+     "sent_on": "2026-11-06"
+    },
+    {
+     "added_pct": 21.1,
+     "kept_pct": 72.8,
+     "seconds": 129,
+     "sent_on": "2026-11-10"
+    },
+    {
+     "added_pct": 20.2,
+     "kept_pct": 86.3,
+     "seconds": 124,
+     "sent_on": "2026-11-09"
+    },
+    {
+     "added_pct": 25.3,
+     "kept_pct": 68.7,
+     "seconds": 201,
+     "sent_on": "2026-11-14"
+    },
+    {
+     "added_pct": 10.2,
+     "kept_pct": 80.3,
+     "seconds": 130,
+     "sent_on": "2026-11-11"
+    },
+    {
+     "added_pct": 13.1,
+     "kept_pct": 73.2,
+     "seconds": 222,
+     "sent_on": "2026-11-14"
+    },
+    {
+     "added_pct": 8.7,
+     "kept_pct": 96.0,
+     "seconds": 115,
+     "sent_on": "2026-11-16"
+    },
+    {
+     "added_pct": 12.1,
+     "kept_pct": 79.8,
+     "seconds": 120,
+     "sent_on": "2026-11-20"
+    },
+    {
+     "added_pct": 25.2,
+     "kept_pct": 79.2,
+     "seconds": 223,
+     "sent_on": "2026-11-19"
+    }
+   ]
+  }
+ ],
+ "generated_for": "2026-11-20"
+}
