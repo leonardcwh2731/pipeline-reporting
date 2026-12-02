@@ -4,6 +4,9 @@ The rule: the email that goes out on Monday is byte-for-byte the copy the operat
 Re-rendering at send time would pick up data that changed overnight, so the reviewed copy
 and the sent copy could differ. Instead, preview stores the HTML and its hash, and the
 scheduled send reads that stored copy.
+
+Production keeps these rows in Supabase Postgres and sends with Postmark
+(`adapters/postmark.py`) from a scheduled job; this repo uses SQLite and a mock sender.
 """
 from __future__ import annotations
 

@@ -13,7 +13,8 @@ authors = [{ name = "Leonard Chin" }]
 dependencies = []
 
 [project.optional-dependencies]
-dev = ["pytest>=7", "ruff>=0.4", "faker>=20"]
+dev = ["pytest>=7", "ruff>=0.4", "faker>=20", "matplotlib>=3.5"]
+email = ["matplotlib>=3.5"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

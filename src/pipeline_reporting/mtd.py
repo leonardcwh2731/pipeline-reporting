@@ -22,11 +22,11 @@ STALLING = "stalling"
 # +1: a higher value is better; -1: a lower value is better.
 DIRECTION = {"rate": 1, "time": -1, "used": 1, "added": -1}
 
-# example values: the targets each measure should stay within
+# production values: the targets each measure should stay within
 KPI = {"rate": lambda v: v >= 80, "time": lambda v: v <= 300,
        "used": lambda v: v >= 80, "added": lambda v: v <= 20}
 
-MIN_SAMPLE = 1  # example value: samples needed on BOTH sides before judging
+MIN_SAMPLE = 1  # production value: samples needed on BOTH sides before judging
 
 
 @dataclass(frozen=True)
